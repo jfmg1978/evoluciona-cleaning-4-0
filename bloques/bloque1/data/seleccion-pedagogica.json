@@ -1,0 +1,36 @@
+{
+  "perfil_pedagogico": "PATHWAY_PRACTICO",
+  "unidad_ids": [
+    "bloque1"
+  ],
+  "unidad_id": "bloque1",
+  "titulo": "Robótica auxiliar en limpieza: usos, límites y supervisión humana",
+  "resultado_observable": "Explica criterios para analizar robótica auxiliar en limpieza, distingue capacidades documentadas de incertidumbres y justifica una recomendación acotada o la necesidad de consultar fuentes y a la persona responsable.",
+  "comprobacion": "Participa en el taller monográfico, revisa la presentación y las 20 flashcards, y completa el test formativo del bloque con sus explicaciones.",
+  "es_cierre": false,
+  "es_ampliacion": false,
+  "siguiente_unidad": null,
+  "siguiente_titulo": null,
+  "anterior_unidad": null,
+  "anterior_titulo": null,
+  "recursos_seleccionados": [
+    "presentacion",
+    "flashcards",
+    "test"
+  ],
+  "recursos_curso": [],
+  "recursos_detalle": [
+    {
+      "tipo": "presentacion",
+      "ruta": "index.html"
+    },
+    {
+      "tipo": "flashcards",
+      "ruta": "recursos/flashcards/flashcards.json"
+    },
+    {
+      "tipo": "test",
+      "ruta": "recursos/test/test.json"
+    }
+  ]
+}

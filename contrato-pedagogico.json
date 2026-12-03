@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "perfil_pedagogico": "PATHWAY_PRACTICO",
+  "publico": "Personas en formación para servicios de limpieza, sin conocimientos previos de robótica ni programación y con competencia digital variable.",
+  "duracion_minutos": 2760,
+  "resultado_final": {
+    "descripcion": "PENDIENTE: definir el resultado final validado del curso.",
+    "criterios_exito": [
+      "PENDIENTE: definir criterios de éxito con la ingeniería didáctica."
+    ]
+  },
+  "evaluacion": {
+    "formal": false,
+    "certificacion_externa": null,
+    "modalidad": "PENDIENTE: confirmar evaluación y su modalidad."
+  },
+  "recorrido": {
+    "principal": [
+      {
+        "id": "bloque1",
+        "titulo": "Robótica auxiliar en limpieza: usos, límites y supervisión humana",
+        "resultado_observable": "Explica criterios para analizar robótica auxiliar en limpieza, distingue capacidades documentadas de incertidumbres y justifica una recomendación acotada o la necesidad de consultar fuentes y a la persona responsable.",
+        "comprobacion": "Participa en el taller monográfico, revisa la presentación y las 20 flashcards, y completa el test formativo del bloque con sus explicaciones."
+      },
+      {
+        "id": "bloque2",
+        "titulo": "Identificación de componentes: sensores, actuadores, batería, carga, ruedas, depósitos, avisos y mantenimiento básico",
+        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+      },
+      {
+        "id": "bloque3",
+        "titulo": "Puesta en marcha supervisada de dispositivos básicos o simuladores",
+        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+      },
+      {
+        "id": "bloque4",
+        "titulo": "Supervisión de funcionamiento y detección de incidencias",
+        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+      },
+      {
+        "id": "bloque5",
+        "titulo": "Seguridad en el uso de dispositivos eléctricos y electrónicos",
+        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+      },
+      {
+        "id": "bloque6",
+        "titulo": "Comparación entre limpieza manual, mecanizada y apoyada por tecnología",
+        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+      },
+      {
+        "id": "bloque7",
+        "titulo": "Registro digital de pruebas, incidencias y resultados",
+        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+      }
+    ],
+    "cierre": "bloque7",
+    "ampliaciones": []
+  },
+  "recursos": [
+    {
+      "tipo": "presentacion",
+      "ambito": "bloque1",
+      "justificacion": "Recurso principal de impartición del taller monográfico: teoría breve en diapositivas con apoyos visuales y notas docentes."
+    },
+    {
+      "tipo": "flashcards",
+      "ambito": "bloque1",
+      "justificacion": "20 tarjetas para recuperación y repaso de conceptos clave sobre usos, límites, evidencia y supervisión."
+    },
+    {
+      "tipo": "test",
+      "ambito": "bloque1",
+      "justificacion": "Autocomprobación formativa por bloque, coherente con la presentación y las flashcards; no es examen final ni certificación."
+    }
+  ],
+  "extensiones": {
+    "codigo_referencia": "ECL-M07-TDI",
+    "estado_contrato": "Preparación de taller monográfico: presentación, 20 flashcards y test seleccionados en bloque1; fuentes y validación curricular aún pendientes.",
+    "horas_documentadas_por_bloque": [
+      6.5,
+      7,
+      7,
+      7,
+      7,
+      7,
+      2.5
+    ],
+    "horas_suma_bloques": 44,
+    "horas_declaradas_documentos": 46,
+    "discrepancia_horas": "PENDIENTE: 44 h desglosadas frente a 46 h declaradas; no ajustar ni redistribuir.",
+    "entrada_excluida": "No incorporar las 4,5 h del módulo ECL-M10-TDI."
+  }
+}

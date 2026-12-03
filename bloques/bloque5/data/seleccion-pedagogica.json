@@ -1,0 +1,92 @@
+{
+  "perfil_pedagogico": "PATHWAY_PRACTICO",
+  "unidad_ids": [
+    "bloque5"
+  ],
+  "unidad_id": "bloque5",
+  "titulo": "Seguridad en el uso de dispositivos eléctricos y electrónicos",
+  "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+  "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+  "es_cierre": false,
+  "es_ampliacion": false,
+  "siguiente_unidad": "bloque6",
+  "siguiente_titulo": "Comparación entre limpieza manual, mecanizada y apoyada por tecnología",
+  "anterior_unidad": "bloque4",
+  "anterior_titulo": "Supervisión de funcionamiento y detección de incidencias",
+  "recursos_seleccionados": [],
+  "recursos_curso": [],
+  "recursos_detalle": [],
+  "recorrido": {
+    "principal": [
+      {
+        "id": "bloque1",
+        "titulo": "Robótica auxiliar en limpieza: usos, límites y supervisión humana",
+        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+      },
+      {
+        "id": "bloque2",
+        "titulo": "Identificación de componentes: sensores, actuadores, batería, carga, ruedas, depósitos, avisos y mantenimiento básico",
+        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+      },
+      {
+        "id": "bloque3",
+        "titulo": "Puesta en marcha supervisada de dispositivos básicos o simuladores",
+        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+      },
+      {
+        "id": "bloque4",
+        "titulo": "Supervisión de funcionamiento y detección de incidencias",
+        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+      },
+      {
+        "id": "bloque5",
+        "titulo": "Seguridad en el uso de dispositivos eléctricos y electrónicos",
+        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+      },
+      {
+        "id": "bloque6",
+        "titulo": "Comparación entre limpieza manual, mecanizada y apoyada por tecnología",
+        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+      },
+      {
+        "id": "bloque7",
+        "titulo": "Registro digital de pruebas, incidencias y resultados",
+        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+      }
+    ],
+    "cierre": "bloque7",
+    "ampliaciones": []
+  },
+  "resolucion": {
+    "generados": [
+      "bloque base (inicio, aula, alumno, recursos, datos)"
+    ],
+    "pendientes": [],
+    "no_aplica": [
+      "presentacion",
+      "profesor",
+      "profesor_plus",
+      "copiloto_profesor",
+      "flashcards",
+      "test",
+      "mini_test",
+      "casos",
+      "practicas",
+      "guia_rapida",
+      "prompts",
+      "mapa_mental",
+      "simulacro",
+      "examen_final",
+      "laboratorio",
+      "proyecto",
+      "reto"
+    ]
+  }
+}

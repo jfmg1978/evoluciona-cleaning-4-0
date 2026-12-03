@@ -1,0 +1,178 @@
+[
+  {
+    "id": "b1-p01",
+    "tema": "Métodos",
+    "subtema": "Clasificación",
+    "dificultad": "media",
+    "pregunta": "Una persona conduce directamente una fregadora motorizada durante la tarea. ¿Qué descripción es más precisa?",
+    "respuestas": [
+      "Limpieza mecanizada guiada",
+      "Limpieza manual directamente",
+      "Operación robotizada autónoma confirmada",
+      "No puede describirse sin conocer la marca"
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "La persona guía directamente un equipo motorizado, por eso “mecanizada guiada” describe el método. La marca no determina por sí sola la categoría ni prueba autonomía.",
+    "error_habitual": "Confundir una etiqueta o supuesto con evidencia suficiente.",
+    "referencia_concepto": "Ingeniería revisada del bloque 1: clasificación; teoría esencial y actividades.",
+    "fuente": "Ingeniería revisada del bloque 1, bloques/bloque1/ingenieria/ingenieria.md. Los escenarios son ficticios y no constituyen fuente factual.",
+    "trazabilidad": "RA1.1; actividad del bloque y teoría correspondiente.",
+    "origen": "Elaboración didáctica a partir de la ingeniería revisada; no generado por IA.",
+    "evidencia_examen_real": "",
+    "tipo_pregunta": "opcion_multiple"
+  },
+  {
+    "id": "b1-p02",
+    "tema": "Métodos",
+    "subtema": "Alcance de una etiqueta",
+    "dificultad": "facil",
+    "pregunta": "La palabra “robot” en una ficha comercial permite concluir que…",
+    "respuestas": [
+      "El equipo puede trabajar sin supervisión en cualquier espacio",
+      "Existe cierto grado de automatización, pero hay que comprobar alcance y condiciones",
+      "La tarea será más segura que la manual",
+      "El fabricante garantiza el resultado en cualquier contexto"
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "La etiqueta no demuestra autonomía completa, idoneidad ni seguridad. Hay que revisar la documentación aplicable y el contexto.",
+    "error_habitual": "Confundir una etiqueta o supuesto con evidencia suficiente.",
+    "referencia_concepto": "Ingeniería revisada del bloque 1: alcance de una etiqueta; teoría esencial y actividades.",
+    "fuente": "Ingeniería revisada del bloque 1, bloques/bloque1/ingenieria/ingenieria.md. Los escenarios son ficticios y no constituyen fuente factual.",
+    "trazabilidad": "RA1.2; actividad del bloque y teoría correspondiente.",
+    "origen": "Elaboración didáctica a partir de la ingeniería revisada; no generado por IA.",
+    "evidencia_examen_real": "",
+    "tipo_pregunta": "opcion_multiple"
+  },
+  {
+    "id": "b1-p03",
+    "tema": "Evidencia",
+    "subtema": "Fuente verificable",
+    "dificultad": "media",
+    "pregunta": "Un compañero afirma que una empresa obtuvo buenos resultados con un robot, pero no aporta referencia. ¿Qué debe registrar el grupo?",
+    "respuestas": [
+      "El resultado como hecho porque parece plausible",
+      "Una cifra aproximada para completar la ficha",
+      "El caso real como pendiente de fuente verificable",
+      "La empresa como fuente suficiente"
+    ],
+    "respuesta_correcta": 2,
+    "explicacion": "Sin una referencia recuperable y datos sobre contexto y alcance, no se puede verificar la afirmación. Se registra como pendiente.",
+    "error_habitual": "Confundir una etiqueta o supuesto con evidencia suficiente.",
+    "referencia_concepto": "Ingeniería revisada del bloque 1: fuente verificable; teoría esencial y actividades.",
+    "fuente": "Ingeniería revisada del bloque 1, bloques/bloque1/ingenieria/ingenieria.md. Los escenarios son ficticios y no constituyen fuente factual.",
+    "trazabilidad": "RA1.3; actividad del bloque y teoría correspondiente.",
+    "origen": "Elaboración didáctica a partir de la ingeniería revisada; no generado por IA.",
+    "evidencia_examen_real": "",
+    "tipo_pregunta": "opcion_multiple"
+  },
+  {
+    "id": "b1-p04",
+    "tema": "Límites",
+    "subtema": "Dato ausente",
+    "dificultad": "media",
+    "pregunta": "El manual aportado no especifica una condición del entorno relevante. ¿Qué respuesta es más rigurosa?",
+    "respuestas": [
+      "Copiar el límite de un modelo parecido",
+      "Estimar un valor conservador",
+      "Suponer que el equipo no tiene límite",
+      "Marcarlo desconocido y consultar fuente aplicable o responsable"
+    ],
+    "respuesta_correcta": 3,
+    "explicacion": "La ausencia de un dato no autoriza a estimarlo ni extrapolarlo. Se mantiene como desconocido y se solicita evidencia aplicable.",
+    "error_habitual": "Confundir una etiqueta o supuesto con evidencia suficiente.",
+    "referencia_concepto": "Ingeniería revisada del bloque 1: dato ausente; teoría esencial y actividades.",
+    "fuente": "Ingeniería revisada del bloque 1, bloques/bloque1/ingenieria/ingenieria.md. Los escenarios son ficticios y no constituyen fuente factual.",
+    "trazabilidad": "RA1.4; actividad del bloque y teoría correspondiente.",
+    "origen": "Elaboración didáctica a partir de la ingeniería revisada; no generado por IA.",
+    "evidencia_examen_real": "",
+    "tipo_pregunta": "opcion_multiple"
+  },
+  {
+    "id": "b1-p05",
+    "tema": "Análisis",
+    "subtema": "Entorno y modelo",
+    "dificultad": "media",
+    "pregunta": "“Hay tránsito de personas durante la tarea” corresponde primero a…",
+    "respuestas": [
+      "Una observación del entorno",
+      "Una prestación garantizada del robot",
+      "Una instrucción del fabricante",
+      "Una conclusión de eficacia"
+    ],
+    "respuesta_correcta": 0,
+    "explicacion": "El tránsito describe el escenario. Para conectarlo con una capacidad o límite del equipo hace falta documentación específica.",
+    "error_habitual": "Confundir una etiqueta o supuesto con evidencia suficiente.",
+    "referencia_concepto": "Ingeniería revisada del bloque 1: entorno y modelo; teoría esencial y actividades.",
+    "fuente": "Ingeniería revisada del bloque 1, bloques/bloque1/ingenieria/ingenieria.md. Los escenarios son ficticios y no constituyen fuente factual.",
+    "trazabilidad": "RA1.5; actividad del bloque y teoría correspondiente.",
+    "origen": "Elaboración didáctica a partir de la ingeniería revisada; no generado por IA.",
+    "evidencia_examen_real": "",
+    "tipo_pregunta": "opcion_multiple"
+  },
+  {
+    "id": "b1-p06",
+    "tema": "Supervisión",
+    "subtema": "Instrucciones",
+    "dificultad": "media",
+    "pregunta": "Un escenario presenta una condición que el extracto simulado no describe. ¿Qué acción encaja con el piloto?",
+    "respuestas": [
+      "Continuar aplicando la rutina más habitual",
+      "Detener la recomendación y consultar a la persona responsable",
+      "Inventar una barrera para resolverlo",
+      "Usar instrucciones de otro modelo"
+    ],
+    "respuesta_correcta": 1,
+    "explicacion": "El material indica escalar condiciones no descritas. El extracto es didáctico, no un manual operativo.",
+    "error_habitual": "Confundir una etiqueta o supuesto con evidencia suficiente.",
+    "referencia_concepto": "Ingeniería revisada del bloque 1: instrucciones; teoría esencial y actividades.",
+    "fuente": "Ingeniería revisada del bloque 1, bloques/bloque1/ingenieria/ingenieria.md. Los escenarios son ficticios y no constituyen fuente factual.",
+    "trazabilidad": "RA1.5; actividad del bloque y teoría correspondiente.",
+    "origen": "Elaboración didáctica a partir de la ingeniería revisada; no generado por IA.",
+    "evidencia_examen_real": "",
+    "tipo_pregunta": "opcion_multiple"
+  },
+  {
+    "id": "b1-p07",
+    "tema": "Decisión",
+    "subtema": "Caso ficticio",
+    "dificultad": "media",
+    "pregunta": "En Centro de Salud Norte no se aporta modelo, manual ni procedimiento local. ¿Qué conclusión está justificada?",
+    "respuestas": [
+      "Recomendar el robot en el pasillo",
+      "Recomendarlo en todas las zonas despejadas",
+      "Indicar que falta información para recomendar el uso",
+      "Afirmar que ningún robot puede usarse en centros de salud"
+    ],
+    "respuesta_correcta": 2,
+    "explicacion": "Sin identificar equipo, instrucciones ni condiciones aplicables, no se sostiene una recomendación ni una prohibición general.",
+    "error_habitual": "Confundir una etiqueta o supuesto con evidencia suficiente.",
+    "referencia_concepto": "Ingeniería revisada del bloque 1: caso ficticio; teoría esencial y actividades.",
+    "fuente": "Ingeniería revisada del bloque 1, bloques/bloque1/ingenieria/ingenieria.md. Los escenarios son ficticios y no constituyen fuente factual.",
+    "trazabilidad": "RA1.5; actividad del bloque y teoría correspondiente.",
+    "origen": "Elaboración didáctica a partir de la ingeniería revisada; no generado por IA.",
+    "evidencia_examen_real": "",
+    "tipo_pregunta": "opcion_multiple"
+  },
+  {
+    "id": "b1-p08",
+    "tema": "Evaluación",
+    "subtema": "Propósito del test",
+    "dificultad": "facil",
+    "pregunta": "¿Qué función tiene el test seleccionado para este bloque?",
+    "respuestas": [
+      "Certificar formalmente el módulo",
+      "Sustituir la evaluación curricular oficial",
+      "Aprobar el uso de un equipo real",
+      "Servir como autocomprobación formativa con explicaciones"
+    ],
+    "respuesta_correcta": 3,
+    "explicacion": "El banco permite recuperar conceptos y revisar el razonamiento. No certifica, no activa examen final ni autoriza operaciones.",
+    "error_habitual": "Confundir una etiqueta o supuesto con evidencia suficiente.",
+    "referencia_concepto": "Ingeniería revisada del bloque 1: propósito del test; teoría esencial y actividades.",
+    "fuente": "Ingeniería revisada del bloque 1, bloques/bloque1/ingenieria/ingenieria.md. Los escenarios son ficticios y no constituyen fuente factual.",
+    "trazabilidad": "RA1.5; actividad del bloque y teoría correspondiente.",
+    "origen": "Elaboración didáctica a partir de la ingeniería revisada; no generado por IA.",
+    "evidencia_examen_real": "",
+    "tipo_pregunta": "opcion_multiple"
+  }
+]

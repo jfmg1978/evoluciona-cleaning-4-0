@@ -1,0 +1,8 @@
+# Perfiles temporales de navegador usados para las capturas: contienen contraseñas, cookies e historial. Nunca se publican.
+capturas/capture-cdp-profile/
+capturas/edge-temp-profile/
+capturas/*-profile/
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

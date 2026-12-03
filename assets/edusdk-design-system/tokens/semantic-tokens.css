@@ -1,0 +1,79 @@
+:root {
+  color-scheme: light;
+
+  --cf-color-background: #FAF7EF;
+  --cf-color-surface: #FFFFFF;
+  --cf-color-surface-raised: #FFFFFF;
+  --cf-color-surface-muted: #F0EBDD;
+  --cf-color-text: #173421;
+  --cf-color-text-muted: #4B5A4F;
+  --cf-color-border: #D6DED4;
+
+  --cf-color-accent: var(--cf-brand-green-dark, #32855A);
+  --cf-color-accent-hover: #123A20;
+  --cf-color-accent-soft: rgba(25, 77, 43, 0.12);
+  --cf-color-accent-text: #FFFFFF;
+  --cf-color-focus: #174DB8;
+
+  --cf-color-input-background: #FFFFFF;
+
+  --cf-color-success: var(--cf-brand-green-dark, #32855A);
+  --cf-color-warning: #775400;
+  --cf-color-danger: var(--cf-brand-red-bright, #C7362E);
+  --cf-color-info: #174DB8;
+
+  --cf-font-body: Arial, Helvetica, sans-serif;
+  --cf-font-heading: Arial, Helvetica, sans-serif;
+  --cf-font-label: Arial, Helvetica, sans-serif;
+  --cf-font-brand-document: "Bebas Neue Pro", sans-serif;
+  --cf-font-brand-accent: "Gotham Black", sans-serif;
+
+  --cf-space-1: 8px;
+  --cf-space-2: 12px;
+  --cf-space-3: 16px;
+  --cf-space-4: 20px;
+  --cf-space-5: 24px;
+  --cf-space-6: 28px;
+
+  --cf-radius-sm: 8px;
+  --cf-radius-md: 12px;
+  --cf-radius-lg: 18px;
+  --cf-radius-pill: 999px;
+
+  --cf-shadow-sm: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --cf-shadow-raised: 0 24px 60px rgba(0, 0, 0, 0.22);
+
+  --cf-border-width: 1px;
+  --cf-border-color: var(--cf-color-border);
+
+  --cf-breakpoint-sm: 520px;
+  --cf-breakpoint-md: 760px;
+  --cf-breakpoint-lg: 980px;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --cf-color-background: #102518;
+  --cf-color-surface: #173421;
+  --cf-color-surface-raised: #21482D;
+  --cf-color-surface-muted: rgba(255,255,255,0.07);
+  --cf-color-text: #FFFDF7;
+  --cf-color-text-muted: #D5E0D5;
+  --cf-color-border: rgba(255, 255, 255, 0.12);
+
+  --cf-color-accent: #FFC928;
+  --cf-color-accent-hover: #F58A00;
+  --cf-color-accent-soft: rgba(255,201,40,0.18);
+  --cf-color-accent-text: #173421;
+  --cf-color-focus: #8CB4FF;
+
+  --cf-color-input-background: #102518;
+
+  --cf-color-success: #8FD19F;
+  --cf-color-warning: #FFC928;
+  --cf-color-danger: #EF6B73;
+  --cf-color-info: #8CB4FF;
+
+  --cf-shadow-sm: 0 16px 40px rgba(0,0,0,0.24);
+}

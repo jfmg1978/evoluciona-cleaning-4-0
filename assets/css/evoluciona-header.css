@@ -1,0 +1,94 @@
+.cf-topbar.cf-topbar--course {
+  gap: var(--cf-space-2);
+  padding: var(--cf-space-2) var(--cf-space-3);
+}
+
+.cf-topbar.cf-topbar--course > .cf-brand {
+  flex: 0 0 auto;
+  max-width: min(100%, 220px);
+}
+
+.cf-topbar.cf-topbar--course .cf-brand__logo {
+  background: transparent;
+  border: 0;
+  height: 52px;
+  max-width: 220px;
+  object-fit: contain;
+  object-position: left center;
+  padding: 0;
+}
+
+[data-theme="dark"] .cf-topbar.cf-topbar--course > .cf-brand {
+  background: #fff;
+  border-radius: var(--cf-radius-sm);
+  padding: 2px 6px;
+}
+
+.cf-topbar.cf-topbar--course > .cf-nav--horizontal {
+  margin-left: auto;
+}
+
+@media (max-width: 640px) {
+  .cf-topbar.cf-topbar--course {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    overflow: visible;
+    width: 100%;
+  }
+
+  .cf-topbar.cf-topbar--course > .cf-brand {
+    flex: 0 1 auto;
+    max-width: calc(100% - 110px);
+    min-width: 0;
+    overflow: visible;
+    width: auto;
+  }
+
+  .cf-topbar.cf-topbar--course .cf-brand__logo {
+    height: 48px;
+    max-width: min(48vw, 180px);
+  }
+
+  .cf-topbar.cf-topbar--course > .theme-toggle {
+    flex: 0 0 auto;
+    margin-left: auto;
+    order: 2;
+    width: auto;
+  }
+
+  .cf-topbar.cf-topbar--course > .cf-nav--horizontal {
+    display: grid !important;
+    flex: 1 0 100%;
+    grid-template-columns: repeat(auto-fit, minmax(84px, 1fr));
+    margin-left: 0;
+    min-width: 0;
+    order: 3;
+    width: 100% !important;
+  }
+
+  .cf-topbar.cf-topbar--course .cf-nav--horizontal .cf-nav__link {
+    justify-content: center;
+    min-width: 0;
+    overflow-wrap: anywhere;
+    padding: var(--cf-space-1);
+    text-align: center;
+    width: 100% !important;
+  }
+
+  .cf-topbar.cf-topbar--course > a.cf-button:not(.cf-brand):not(.theme-toggle) {
+    flex: 1 1 auto;
+    justify-content: center;
+    order: 4;
+    width: auto;
+  }
+
+  .cf-topbar.cf-topbar--course .deck-tools {
+    flex: 1 0 100%;
+    flex-wrap: wrap;
+    order: 5;
+    width: 100%;
+  }
+}

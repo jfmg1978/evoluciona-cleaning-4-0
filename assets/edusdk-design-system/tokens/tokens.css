@@ -1,0 +1,19 @@
+:root {
+  --cf-brand-green-bright: #194D2B;
+  --cf-brand-green-bright-rgb: 25, 77, 43;
+
+  --cf-brand-green-dark: #194D2B;
+  --cf-brand-green-dark-rgb: 25, 77, 43;
+
+  --cf-brand-blue-bright: #174DB8;
+  --cf-brand-blue-bright-rgb: 23, 77, 184;
+
+  --cf-brand-yellow-bright: #FFC928;
+  --cf-brand-yellow-bright-rgb: 255, 201, 40;
+
+  --cf-brand-red-bright: #B3261E;
+  --cf-brand-red-bright-rgb: 179, 38, 30;
+
+  --cf-brand-pink-pale-intense: #F1B3AA;
+  --cf-brand-pink-pale-intense-rgb: 241, 179, 170;
+}

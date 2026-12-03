@@ -1,0 +1,109 @@
+.cf-corp-band {
+  background: #fff;
+}
+
+.cf-corp-band__trigger {
+  align-items: center;
+  background: transparent;
+  border: 0;
+  border-radius: var(--cf-radius-sm);
+  color: var(--cf-brand-green-dark, #194D2B);
+  cursor: zoom-in;
+  display: grid;
+  font: inherit;
+  gap: var(--cf-space-1);
+  justify-items: center;
+  max-width: 100%;
+  padding: var(--cf-space-1);
+  width: min(100%, 1050px);
+}
+
+.cf-corp-band__trigger:focus-visible {
+  outline: 3px solid var(--cf-color-focus);
+  outline-offset: 3px;
+}
+
+.cf-corp-band__logo--wide {
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+  width: 100%;
+}
+
+.cf-corp-band__hint {
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.cf-corp-band__dialog {
+  box-sizing: border-box;
+  background: var(--cf-color-surface);
+  border: 1px solid var(--cf-color-border);
+  border-radius: var(--cf-radius-md);
+  box-shadow: var(--cf-shadow-raised);
+  color: var(--cf-color-text);
+  margin: auto;
+  max-height: calc(100vh - 24px);
+  max-height: calc(100dvh - 24px);
+  max-width: min(1100px, calc(100vw - 24px));
+  overflow: auto;
+  padding: clamp(12px, 2vw, 24px);
+}
+
+.cf-corp-band__dialog::backdrop {
+  background: rgba(16, 37, 24, 0.82);
+}
+
+.cf-corp-band__dialog:focus-visible {
+  outline: 3px solid var(--cf-color-focus);
+  outline-offset: 3px;
+}
+
+.cf-corp-band__dialog-header {
+  align-items: center;
+  display: flex;
+  gap: var(--cf-space-3);
+  justify-content: space-between;
+  margin-bottom: var(--cf-space-3);
+}
+
+.cf-corp-band__dialog-header h2 {
+  font-size: clamp(1.1rem, 3vw, 1.5rem);
+  line-height: 1.2;
+  margin: 0;
+}
+
+.cf-corp-band__dialog .cf-button {
+  font-size: 1rem;
+}
+
+.cf-corp-band__dialog-logo {
+  background: #fff;
+  border-radius: var(--cf-radius-sm);
+  display: block;
+  height: auto;
+  max-height: calc(100dvh - 112px);
+  max-width: 100%;
+  object-fit: contain;
+  width: auto;
+}
+
+@media (max-width: 640px) {
+  .cf-corp-band__dialog {
+    max-height: calc(100dvh - 16px);
+    max-width: calc(100vw - 16px);
+    padding: 10px;
+    width: calc(100vw - 16px);
+  }
+
+  .cf-corp-band__dialog-header {
+    gap: var(--cf-space-2);
+    margin-bottom: var(--cf-space-2);
+  }
+
+  .cf-corp-band__dialog-logo {
+    max-height: calc(100dvh - 88px);
+    width: 100%;
+  }
+}

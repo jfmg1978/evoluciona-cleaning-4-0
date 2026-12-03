@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AUPEX · Evoluciona Cleaning 4.0 · ECL-M07-TDI · Recursos · Bloque 7</title>
+  <link rel="stylesheet" href="../../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="../bloque-theme.css">
+  <script src="../../../assets/js/theme-toggle.js?v=2" defer></script>
+<link rel="stylesheet" href="../../../assets/css/evoluciona-header.css"></head>
+<body class="block-page block-page--resources">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="../../../inicio.html" aria-label="Inicio del Bloque 7">
+      <img class="cf-brand__logo" src="../../../documentacion-original/Logo%20tandem.png" alt="Logo Tándem">
+      
+    </a>
+    <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegacion del Bloque 7">
+      <a class="cf-nav__link" href="../../../inicio.html" id="navCursoInicio">← Inicio del curso</a>
+      <a class="cf-nav__link" href="../inicio.html">Inicio</a>
+      <a class="cf-nav__link" href="../index.html" id="navAula">Aula</a>
+      
+      <a class="cf-nav__link" href="../alumno/index.html" id="navAlumno">Alumno</a>
+      <a class="cf-nav__link is-active" href="index.html" id="navRecursos" aria-current="page">Recursos</a>
+    </nav>
+    <button class="cf-button cf-button--secondary theme-toggle" type="button" data-theme-toggle aria-label="Activar modo oscuro" aria-pressed="false">
+      <span data-theme-icon aria-hidden="true">&#9790;</span>
+      <span data-theme-label>Modo oscuro</span>
+    </button>
+  </header>
+
+  <main class="block-shell">
+    <section class="block-hero block-hero--compact">
+      <span class="cf-chip cf-chip--accent">Recursos</span>
+      <h1>Recursos del Bloque 7</h1>
+      <p>Indice de artefactos del bloque. Mantener contenido pedagogico separado de la presentacion.</p>
+    </section>
+
+    <section class="resource-grid" id="resourceGrid">
+      <a class="resource-card cf-card cf-card--interactive" href="../alumno/index.html" id="resCardAlumno"><h2>Alumno</h2><p>Ficha, flashcards, casos, mini test y mapa mental.</p></a>
+      
+      
+      <article class="resource-card cf-card" id="resCardDatos"><h2>Datos del bloque</h2><p>JSON interno consumido por las vistas del bloque.</p></article>
+    </section>
+  </main>
+  <script src="../data/bloque7.js"></script>
+  <script>
+    (() => {
+      const data = window.EDUSDK_BLOQUE || {};
+      const perfil = data.perfil_pedagogico || "";
+      if (!perfil) return; // Legacy: conservacion exacta del comportamiento anterior
+
+      const recursos = new Set(data.recursos_seleccionados || []);
+      const recursosCurso = new Set(data.recursos_curso || []);
+      const hasProfesor = recursos.has('profesor') || recursosCurso.has('profesor') || recursosCurso.has('profesor_plus');
+      const hasMapa = recursos.has('mapa_mental') || recursosCurso.has('mapa_mental');
+
+      const navAula = document.getElementById('navAula');
+      const navProfesor = document.getElementById('navProfesor');
+      if (perfil === 'PATHWAY_PRACTICO' && navAula) navAula.textContent = 'Experiencia';
+      if (navProfesor && !hasProfesor) navProfesor.remove();
+
+      const grid = document.getElementById('resourceGrid');
+      if (!grid) return;
+
+      function esc(value) {
+        return String(value ?? '').replace(/[&<>"']/g, char => ({
+          '&': '&amp;',
+          '<': '&lt;',
+          '>': '&gt;',
+          '"': '&quot;',
+          "'": '&#39;'
+        }[char]));
+      }
+
+      const cards = [];
+      cards.push('<a class="resource-card cf-card cf-card--interactive" href="../alumno/index.html"><h2>Alumno</h2><p>' + (perfil === 'PATHWAY_PRACTICO' ? 'Ficha de experiencia practica y seguimiento.' : 'Ficha y contenidos de estudio.') + '</p></a>');
+
+      if (hasProfesor) {
+        cards.push('<a class="resource-card cf-card cf-card--interactive" href="../profesor/index.html"><h2>Profesor</h2><p>Guion docente y apoyos de facilitacion.</p></a>');
+      }
+      if (hasMapa) {
+        cards.push('<a class="resource-card cf-card cf-card--interactive" href="mapas/index.html"><h2>Mapa mental</h2><p>Visor canonico EduSDK generado desde la fuente pedagogica.</p></a>');
+      }
+      if (recursos.has('guia_rapida')) {
+        cards.push('<article class="resource-card cf-card"><h2>Guia rapida</h2><p>Chuleta y referencia rapida de apoyo para la practica.</p></article>');
+      }
+      if (recursos.has('test') || recursos.has('mini_test')) {
+        cards.push('<a class="resource-card cf-card cf-card--interactive" href="../alumno/index.html"><h2>Mini test</h2><p>Autoevaluacion rapida de conceptos clave.</p></a>');
+      }
+      if (recursos.has('casos')) {
+        cards.push('<a class="resource-card cf-card cf-card--interactive" href="../alumno/index.html"><h2>Casos practicos</h2><p>Situaciones reales de analisis y toma de decisiones.</p></a>');
+      }
+      if (Array.isArray(data.artefactos)) {
+        data.artefactos.forEach(function(item) {
+          cards.push('<a class="resource-card cf-card cf-card--interactive" href="../../../' + esc(item.archivo || '') + '"' + (item.tipo === 'descargable' ? ' download' : '') + '><h2>' + esc(item.titulo || 'Descargable') + '</h2><p>' + esc(item.descripcion || '') + '</p></a>');
+        });
+      }
+      cards.push('<article class="resource-card cf-card"><h2>Datos del bloque</h2><p>JSON interno consumido por las vistas del bloque.</p></article>');
+
+      grid.innerHTML = cards.join('');
+    })();
+  </script>
+</body>
+</html>

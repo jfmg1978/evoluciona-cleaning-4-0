@@ -1,0 +1,306 @@
+[
+  {
+    "archivo": "recortes/aupex-cartel.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      22,
+      20,
+      327,
+      130
+    ],
+    "dimensiones": [
+      305,
+      110
+    ],
+    "sha256": "a7017a60048c178ef9baaf03501f0461301a01b2ee64582c9a84769a5c3e4ed9",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/proyecto-firma-completa.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      107,
+      160,
+      988,
+      405
+    ],
+    "dimensiones": [
+      881,
+      245
+    ],
+    "sha256": "9b4477999c1da049cfedc512a0c78fe8a51df473b983fd08b3da3ee34b8c72de",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/proyecto-simbolo.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      109,
+      162,
+      360,
+      403
+    ],
+    "dimensiones": [
+      251,
+      241
+    ],
+    "sha256": "1c21ac7bafd082eae52ae50c78ebf2a239f658c60780a63541e7ce504cdab400",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/cabecera-proyecto.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      0,
+      0,
+      1055,
+      475
+    ],
+    "dimensiones": [
+      1055,
+      475
+    ],
+    "sha256": "c90b019e970110f33eea795bf85b8c9b32d84c5f50ba645b31346d12731bb686",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/titulo-formacion.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      94,
+      474,
+      962,
+      742
+    ],
+    "dimensiones": [
+      868,
+      268
+    ],
+    "sha256": "73ad94a6c5cc1d46f0edf40be0a00c7b0d4e1ce4635d73f37b8a5531a1e9a759",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/escena-limpieza.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      0,
+      746,
+      1055,
+      1176
+    ],
+    "dimensiones": [
+      1055,
+      430
+    ],
+    "sha256": "374391ac9c5de5613c61086fb08f9f3a1024e5e0d5e2313e6b7da8f16709c865",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/carro-limpieza.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      48,
+      753,
+      359,
+      1153
+    ],
+    "dimensiones": [
+      311,
+      400
+    ],
+    "sha256": "391f20abaec6953215b21ca648ef5d792e16d71efe1252bd427af5a517401ab9",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/maquina-limpieza.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      370,
+      940,
+      728,
+      1173
+    ],
+    "dimensiones": [
+      358,
+      233
+    ],
+    "sha256": "2c3981a2191ccd1e495838c07d494ec0334aad3e7284c1f901d95f2c91ca552d",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/tecnologia-ia.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      349,
+      747,
+      740,
+      947
+    ],
+    "dimensiones": [
+      391,
+      200
+    ],
+    "sha256": "72942596827b9c4144583c5cf812c5af897d8ace4b4bd1d0e95cb0dcd51fb2a0",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/pilares-completos.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      50,
+      1177,
+      1009,
+      1358
+    ],
+    "dimensiones": [
+      959,
+      181
+    ],
+    "sha256": "99c16da054978a9275734fc0d09d292f7722da6b8bf4972f3a69c6654b1c8f4b",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/pilar-espacios-publicos.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      77,
+      1193,
+      291,
+      1338
+    ],
+    "dimensiones": [
+      214,
+      145
+    ],
+    "sha256": "3c708eab127549a3244f6f5684e0fac920ef46c83d6860f0076eebcaa9a25979",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/pilar-sostenibilidad.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      313,
+      1193,
+      521,
+      1338
+    ],
+    "dimensiones": [
+      208,
+      145
+    ],
+    "sha256": "f1e78c714f3bbf141d8b7bffda14552a055a8013c191b7eed0a309051b27491e",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/pilar-innovacion.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      540,
+      1193,
+      745,
+      1338
+    ],
+    "dimensiones": [
+      205,
+      145
+    ],
+    "sha256": "bdb82c9cd1cb61fb23cc3411871002f315877e46eda2f41f99db5ded0b4804a9",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/pilar-empleabilidad.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      765,
+      1193,
+      984,
+      1338
+    ],
+    "dimensiones": [
+      219,
+      145
+    ],
+    "sha256": "90deb651e498e8bd50025175ba9db9ca7bdd71ef0f55463160c106ebb68947d8",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/pie-institucional-completo.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      27,
+      1367,
+      1037,
+      1491
+    ],
+    "dimensiones": [
+      1010,
+      124
+    ],
+    "sha256": "93a30069e47204c454f32af0de18ff6b90b3adcd5a4232c78cc85fb346f1f013",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/ue-fse.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      46,
+      1390,
+      239,
+      1477
+    ],
+    "dimensiones": [
+      193,
+      87
+    ],
+    "sha256": "fbd5c9e159a7beabb98f923c8dbbe09734288e05431c94dfe906c1753d8b7ac6",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/gobierno-ministerio-sepe.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      261,
+      1390,
+      598,
+      1477
+    ],
+    "dimensiones": [
+      337,
+      87
+    ],
+    "sha256": "9025c621e155a0d24fddf14d9d7c389247bf1511decec3de56a937cc7773e63a",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/fondos-europeos.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      616,
+      1390,
+      838,
+      1477
+    ],
+    "dimensiones": [
+      222,
+      87
+    ],
+    "sha256": "9b0b663f906ec60ac29e73473e25930b6cdd5693e4bbb222f3726bd521b5f9af",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  },
+  {
+    "archivo": "recortes/programa-tandem.png",
+    "origen": "referencias/cartel-oficial.jpeg",
+    "caja_xyxy": [
+      859,
+      1390,
+      1021,
+      1477
+    ],
+    "dimensiones": [
+      162,
+      87
+    ],
+    "sha256": "a51433a92aa4efe3222288e3bce278fd9b324a192510981d95c55162908a285b",
+    "estado": "Recorte raster con fondo; referencia, no original independiente"
+  }
+]

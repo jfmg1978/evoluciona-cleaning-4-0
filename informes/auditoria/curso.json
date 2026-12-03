@@ -1,0 +1,961 @@
+{
+  "curso": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza",
+  "perfil_pedagogico": "PATHWAY_PRACTICO",
+  "modo": "CONTRATO",
+  "estado_global": "APTO",
+  "contrato_path": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\contrato-pedagogico.json",
+  "bloques": [
+    {
+      "bloque": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque1",
+      "slug": "bloque1",
+      "perfil_pedagogico": "PATHWAY_PRACTICO",
+      "modo": "CONTRATO_BLOQUE",
+      "estado_global": "APTO",
+      "recursos": [
+        {
+          "tipo": "casos",
+          "ambito": "bloque1",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "chuletas",
+          "ambito": "bloque1",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "flashcards",
+          "ambito": "bloque1",
+          "seleccionado": true,
+          "presente": true,
+          "estado": "APTO",
+          "ubicacion": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque1\\recursos\\flashcards\\flashcards.json",
+          "detalle": "Recurso seleccionado y presente. Si es un banco de preguntas, auditar con auditor-pedagogico.py con los criterios completos de calidad."
+        },
+        {
+          "tipo": "guia_rapida",
+          "ambito": "bloque1",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mapa",
+          "ambito": "bloque1",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mapa_mental",
+          "ambito": "bloque1",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "practicas",
+          "ambito": "bloque1",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "presentacion",
+          "ambito": "bloque1",
+          "seleccionado": true,
+          "presente": true,
+          "estado": "APTO",
+          "ubicacion": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque1\\index.html",
+          "detalle": "Recurso seleccionado y presente. Si es un banco de preguntas, auditar con auditor-pedagogico.py con los criterios completos de calidad."
+        },
+        {
+          "tipo": "profesor",
+          "ambito": "bloque1",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "prompts",
+          "ambito": "bloque1",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "test",
+          "ambito": "bloque1",
+          "seleccionado": true,
+          "presente": true,
+          "estado": "APTO",
+          "ubicacion": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque1\\recursos\\test\\test.json",
+          "detalle": "Recurso seleccionado y presente. Si es un banco de preguntas, auditar con auditor-pedagogico.py con los criterios completos de calidad."
+        }
+      ],
+      "incidencias": [],
+      "fases_pendientes": [],
+      "desviaciones": [],
+      "resultado_observable": "Explica criterios para analizar robótica auxiliar en limpieza, distingue capacidades documentadas de incertidumbres y justifica una recomendación acotada o la necesidad de consultar fuentes y a la persona responsable.",
+      "comprobacion": "Participa en el taller monográfico, revisa la presentación y las 20 flashcards, y completa el test formativo del bloque con sus explicaciones.",
+      "estado_contenido": "COMPLETO",
+      "hallazgos_contenido": []
+    },
+    {
+      "bloque": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque2",
+      "slug": "bloque2",
+      "perfil_pedagogico": "PATHWAY_PRACTICO",
+      "modo": "CONTRATO_BLOQUE",
+      "estado_global": "APTO",
+      "recursos": [
+        {
+          "tipo": "casos",
+          "ambito": "bloque2",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "chuletas",
+          "ambito": "bloque2",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "flashcards",
+          "ambito": "bloque2",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "guia_rapida",
+          "ambito": "bloque2",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mapa",
+          "ambito": "bloque2",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mapa_mental",
+          "ambito": "bloque2",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mini_test",
+          "ambito": "bloque2",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "practicas",
+          "ambito": "bloque2",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "profesor",
+          "ambito": "bloque2",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "prompts",
+          "ambito": "bloque2",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "test",
+          "ambito": "bloque2",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        }
+      ],
+      "incidencias": [],
+      "fases_pendientes": [],
+      "desviaciones": [],
+      "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+      "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+      "estado_contenido": "PROVISIONAL",
+      "hallazgos_contenido": [
+        {
+          "tipo": "INFO",
+          "codigo": "CONTENIDO_SCAFFOLD",
+          "mensaje": "Bloque 'bloque2' con contenido de scaffold sin sustituir: slide 1 con huella de plantilla.",
+          "ubicacion": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque2",
+          "detalle": "",
+          "sugerencia": ""
+        }
+      ]
+    },
+    {
+      "bloque": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque3",
+      "slug": "bloque3",
+      "perfil_pedagogico": "PATHWAY_PRACTICO",
+      "modo": "CONTRATO_BLOQUE",
+      "estado_global": "APTO",
+      "recursos": [
+        {
+          "tipo": "casos",
+          "ambito": "bloque3",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "chuletas",
+          "ambito": "bloque3",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "flashcards",
+          "ambito": "bloque3",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "guia_rapida",
+          "ambito": "bloque3",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mapa",
+          "ambito": "bloque3",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mapa_mental",
+          "ambito": "bloque3",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mini_test",
+          "ambito": "bloque3",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "practicas",
+          "ambito": "bloque3",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "profesor",
+          "ambito": "bloque3",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "prompts",
+          "ambito": "bloque3",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "test",
+          "ambito": "bloque3",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        }
+      ],
+      "incidencias": [],
+      "fases_pendientes": [],
+      "desviaciones": [],
+      "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+      "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+      "estado_contenido": "PROVISIONAL",
+      "hallazgos_contenido": [
+        {
+          "tipo": "INFO",
+          "codigo": "CONTENIDO_SCAFFOLD",
+          "mensaje": "Bloque 'bloque3' con contenido de scaffold sin sustituir: slide 1 con huella de plantilla.",
+          "ubicacion": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque3",
+          "detalle": "",
+          "sugerencia": ""
+        }
+      ]
+    },
+    {
+      "bloque": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque4",
+      "slug": "bloque4",
+      "perfil_pedagogico": "PATHWAY_PRACTICO",
+      "modo": "CONTRATO_BLOQUE",
+      "estado_global": "APTO",
+      "recursos": [
+        {
+          "tipo": "casos",
+          "ambito": "bloque4",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "chuletas",
+          "ambito": "bloque4",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "flashcards",
+          "ambito": "bloque4",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "guia_rapida",
+          "ambito": "bloque4",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mapa",
+          "ambito": "bloque4",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mapa_mental",
+          "ambito": "bloque4",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mini_test",
+          "ambito": "bloque4",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "practicas",
+          "ambito": "bloque4",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "profesor",
+          "ambito": "bloque4",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "prompts",
+          "ambito": "bloque4",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "test",
+          "ambito": "bloque4",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        }
+      ],
+      "incidencias": [],
+      "fases_pendientes": [],
+      "desviaciones": [],
+      "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+      "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+      "estado_contenido": "PROVISIONAL",
+      "hallazgos_contenido": [
+        {
+          "tipo": "INFO",
+          "codigo": "CONTENIDO_SCAFFOLD",
+          "mensaje": "Bloque 'bloque4' con contenido de scaffold sin sustituir: slide 1 con huella de plantilla.",
+          "ubicacion": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque4",
+          "detalle": "",
+          "sugerencia": ""
+        }
+      ]
+    },
+    {
+      "bloque": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque5",
+      "slug": "bloque5",
+      "perfil_pedagogico": "PATHWAY_PRACTICO",
+      "modo": "CONTRATO_BLOQUE",
+      "estado_global": "APTO",
+      "recursos": [
+        {
+          "tipo": "casos",
+          "ambito": "bloque5",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "chuletas",
+          "ambito": "bloque5",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "flashcards",
+          "ambito": "bloque5",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "guia_rapida",
+          "ambito": "bloque5",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mapa",
+          "ambito": "bloque5",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mapa_mental",
+          "ambito": "bloque5",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mini_test",
+          "ambito": "bloque5",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "practicas",
+          "ambito": "bloque5",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "profesor",
+          "ambito": "bloque5",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "prompts",
+          "ambito": "bloque5",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "test",
+          "ambito": "bloque5",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        }
+      ],
+      "incidencias": [],
+      "fases_pendientes": [],
+      "desviaciones": [],
+      "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+      "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+      "estado_contenido": "PROVISIONAL",
+      "hallazgos_contenido": [
+        {
+          "tipo": "INFO",
+          "codigo": "CONTENIDO_SCAFFOLD",
+          "mensaje": "Bloque 'bloque5' con contenido de scaffold sin sustituir: slide 1 con huella de plantilla.",
+          "ubicacion": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque5",
+          "detalle": "",
+          "sugerencia": ""
+        }
+      ]
+    },
+    {
+      "bloque": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque6",
+      "slug": "bloque6",
+      "perfil_pedagogico": "PATHWAY_PRACTICO",
+      "modo": "CONTRATO_BLOQUE",
+      "estado_global": "APTO",
+      "recursos": [
+        {
+          "tipo": "casos",
+          "ambito": "bloque6",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "chuletas",
+          "ambito": "bloque6",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "flashcards",
+          "ambito": "bloque6",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "guia_rapida",
+          "ambito": "bloque6",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mapa",
+          "ambito": "bloque6",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mapa_mental",
+          "ambito": "bloque6",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mini_test",
+          "ambito": "bloque6",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "practicas",
+          "ambito": "bloque6",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "profesor",
+          "ambito": "bloque6",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "prompts",
+          "ambito": "bloque6",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "test",
+          "ambito": "bloque6",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        }
+      ],
+      "incidencias": [],
+      "fases_pendientes": [],
+      "desviaciones": [],
+      "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+      "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+      "estado_contenido": "PROVISIONAL",
+      "hallazgos_contenido": [
+        {
+          "tipo": "INFO",
+          "codigo": "CONTENIDO_SCAFFOLD",
+          "mensaje": "Bloque 'bloque6' con contenido de scaffold sin sustituir: slide 1 con huella de plantilla.",
+          "ubicacion": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque6",
+          "detalle": "",
+          "sugerencia": ""
+        }
+      ]
+    },
+    {
+      "bloque": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque7",
+      "slug": "bloque7",
+      "perfil_pedagogico": "PATHWAY_PRACTICO",
+      "modo": "CONTRATO_BLOQUE",
+      "estado_global": "APTO",
+      "recursos": [
+        {
+          "tipo": "casos",
+          "ambito": "bloque7",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "chuletas",
+          "ambito": "bloque7",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "flashcards",
+          "ambito": "bloque7",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "guia_rapida",
+          "ambito": "bloque7",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mapa",
+          "ambito": "bloque7",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mapa_mental",
+          "ambito": "bloque7",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "mini_test",
+          "ambito": "bloque7",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "practicas",
+          "ambito": "bloque7",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "profesor",
+          "ambito": "bloque7",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "prompts",
+          "ambito": "bloque7",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        },
+        {
+          "tipo": "test",
+          "ambito": "bloque7",
+          "seleccionado": false,
+          "presente": false,
+          "estado": "NO_APLICA",
+          "ubicacion": "",
+          "detalle": "Recurso no seleccionado en contrato y ausente en disco."
+        }
+      ],
+      "incidencias": [],
+      "fases_pendientes": [],
+      "desviaciones": [],
+      "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+      "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+      "estado_contenido": "PROVISIONAL",
+      "hallazgos_contenido": [
+        {
+          "tipo": "INFO",
+          "codigo": "CONTENIDO_SCAFFOLD",
+          "mensaje": "Bloque 'bloque7' con contenido de scaffold sin sustituir: slide 1 con huella de plantilla.",
+          "ubicacion": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque7",
+          "detalle": "",
+          "sugerencia": ""
+        }
+      ]
+    }
+  ],
+  "recursos_curso": [
+    {
+      "tipo": "examen",
+      "ambito": "curso",
+      "seleccionado": false,
+      "presente": false,
+      "estado": "NO_APLICA",
+      "ubicacion": "",
+      "detalle": "Recurso de curso no seleccionado en contrato y ausente."
+    },
+    {
+      "tipo": "examen_final",
+      "ambito": "curso",
+      "seleccionado": false,
+      "presente": false,
+      "estado": "NO_APLICA",
+      "ubicacion": "",
+      "detalle": "Recurso de curso no seleccionado en contrato y ausente."
+    },
+    {
+      "tipo": "profesor_plus",
+      "ambito": "curso",
+      "seleccionado": false,
+      "presente": false,
+      "estado": "NO_APLICA",
+      "ubicacion": "",
+      "detalle": "Recurso de curso no seleccionado en contrato y ausente."
+    },
+    {
+      "tipo": "simulacro",
+      "ambito": "curso",
+      "seleccionado": false,
+      "presente": false,
+      "estado": "NO_APLICA",
+      "ubicacion": "",
+      "detalle": "Recurso de curso no seleccionado en contrato y ausente."
+    }
+  ],
+  "incidencias": [],
+  "fases_pendientes": [],
+  "desviaciones": [],
+  "estado_contenido": "PROVISIONAL",
+  "estado_publicacion": "NO_LISTO",
+  "hallazgos_contenido": [
+    {
+      "tipo": "INFO",
+      "codigo": "CONTENIDO_SCAFFOLD",
+      "mensaje": "Bloque 'bloque2' con contenido de scaffold sin sustituir: slide 1 con huella de plantilla.",
+      "ubicacion": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque2",
+      "detalle": "",
+      "sugerencia": ""
+    },
+    {
+      "tipo": "INFO",
+      "codigo": "CONTENIDO_SCAFFOLD",
+      "mensaje": "Bloque 'bloque3' con contenido de scaffold sin sustituir: slide 1 con huella de plantilla.",
+      "ubicacion": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque3",
+      "detalle": "",
+      "sugerencia": ""
+    },
+    {
+      "tipo": "INFO",
+      "codigo": "CONTENIDO_SCAFFOLD",
+      "mensaje": "Bloque 'bloque4' con contenido de scaffold sin sustituir: slide 1 con huella de plantilla.",
+      "ubicacion": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque4",
+      "detalle": "",
+      "sugerencia": ""
+    },
+    {
+      "tipo": "INFO",
+      "codigo": "CONTENIDO_SCAFFOLD",
+      "mensaje": "Bloque 'bloque5' con contenido de scaffold sin sustituir: slide 1 con huella de plantilla.",
+      "ubicacion": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque5",
+      "detalle": "",
+      "sugerencia": ""
+    },
+    {
+      "tipo": "INFO",
+      "codigo": "CONTENIDO_SCAFFOLD",
+      "mensaje": "Bloque 'bloque6' con contenido de scaffold sin sustituir: slide 1 con huella de plantilla.",
+      "ubicacion": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque6",
+      "detalle": "",
+      "sugerencia": ""
+    },
+    {
+      "tipo": "INFO",
+      "codigo": "CONTENIDO_SCAFFOLD",
+      "mensaje": "Bloque 'bloque7' con contenido de scaffold sin sustituir: slide 1 con huella de plantilla.",
+      "ubicacion": "C:\\Users\\circularfab\\Documents\\DronLab\\DronLab-Organizado\\robotica_limpieza\\bloques\\bloque7",
+      "detalle": "",
+      "sugerencia": ""
+    }
+  ]
+}

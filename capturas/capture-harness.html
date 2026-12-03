@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Captura temporal</title>
+  <style>
+    html,
+    body,
+    iframe {
+      border: 0;
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+      padding: 0;
+      width: 100%;
+    }
+
+    iframe {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <iframe id="course-capture" title="Captura temporal del curso"></iframe>
+  <script>
+    var frame = document.getElementById("course-capture");
+    var params = new URLSearchParams(window.location.search);
+
+    frame.addEventListener("load", function () {
+      var doc = frame.contentDocument;
+      var theme = params.get("theme") === "dark" ? "dark" : "light";
+
+      if (doc.documentElement.getAttribute("data-theme") !== theme) {
+        doc.querySelector("[data-theme-toggle]").click();
+      }
+
+      if (params.get("logos") === "open") {
+        doc.querySelector("[data-brand-logos-open]").click();
+      }
+    });
+
+    frame.src = "../inicio.html?capture-harness=1";
+  </script>
+</body>
+</html>

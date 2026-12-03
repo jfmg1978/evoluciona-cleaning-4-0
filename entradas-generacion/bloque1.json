@@ -1,0 +1,24 @@
+{
+  "numero": 1,
+  "slug": "bloque1",
+  "producto": "AUPEX · Evoluciona Cleaning 4.0 · ECL-M07-TDI",
+  "curso": "Automatización básica y robótica auxiliar aplicada a servicios de limpieza",
+  "titulo": "Robótica auxiliar en limpieza: usos, límites y supervisión humana",
+  "duracion": "390 min (6 h 30 min) de taller: explicación dialogada, interacción, actividades de apoyo, repaso con flashcards y evaluación formativa. Dos pausas de 15 min propuestas; pendiente confirmar si se incluyen en las 6,5 h o se añaden.",
+  "descripcion": "Taller monográfico sobre usos, límites, evidencia y supervisión humana de la robótica auxiliar en limpieza. Pilotaje documental y simulado, sin robot físico.",
+  "color_acento": "green",
+  "recursos": {
+    "flashcards": 20,
+    "preguntas_test": 8,
+    "casos": 0,
+    "practicas": 0,
+    "guias_rapidas": 0,
+    "mapas": 0,
+    "presentacion": 14
+  },
+  "evaluacion_final": {
+    "activar": false,
+    "config": "examen-final/exam-config.json",
+    "motor": "assets/edusdk-exam/"
+  }
+}

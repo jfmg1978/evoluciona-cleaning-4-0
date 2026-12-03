@@ -1,0 +1,171 @@
+.aula-layout {
+  display: grid;
+  gap: var(--cf-space-4);
+}
+
+.slide-stage {
+  display: grid;
+  gap: var(--cf-space-4);
+  min-height: 520px;
+  padding: clamp(20px, 4vw, 34px);
+}
+
+.slide-progress {
+  align-items: center;
+  display: flex;
+  gap: var(--cf-space-2);
+}
+
+.progress-wrap {
+  background: var(--cf-color-surface-muted);
+  border: var(--cf-border-width) solid var(--cf-color-border);
+  border-radius: var(--cf-radius-pill);
+  flex: 1;
+  height: 12px;
+  overflow: hidden;
+}
+
+.progress {
+  background: var(--cf-color-accent);
+  border-radius: inherit;
+  display: block;
+  height: 100%;
+  transition: width 160ms ease;
+  width: 0;
+}
+
+.slides {
+  display: grid;
+  min-height: 340px;
+}
+
+.slide {
+  align-content: center;
+  display: none;
+  gap: var(--cf-space-3);
+}
+
+.slide.active {
+  display: grid;
+}
+
+.slide h1 {
+  color: var(--cf-color-text);
+  font-family: var(--cf-font-heading);
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.05;
+  margin: 0;
+}
+
+.slide p {
+  color: var(--cf-color-text-muted);
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin: 0;
+  max-width: 780px;
+}
+
+.microphase-prompts {
+  color: var(--cf-color-text);
+  display: grid;
+  gap: var(--cf-space-2);
+  line-height: 1.55;
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.microphase-diagnostic {
+  background: var(--cf-color-surface-muted);
+  border: var(--cf-border-width) solid var(--cf-color-border);
+  border-radius: var(--cf-radius-md);
+  display: grid;
+  gap: var(--cf-space-3);
+  padding: var(--cf-space-3);
+}
+
+.microphase-diagnostic h3,
+.microphase-diagnostic p {
+  margin: 0;
+}
+
+.diagnostic-grid {
+  display: grid;
+  gap: var(--cf-space-2);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.diagnostic-card {
+  background: var(--cf-color-surface);
+  border: var(--cf-border-width) solid var(--cf-color-border);
+  border-radius: var(--cf-radius-md);
+  margin: 0;
+  min-width: 0;
+  padding: var(--cf-space-3);
+}
+
+.diagnostic-card legend {
+  color: var(--cf-color-text);
+  font-family: var(--cf-font-heading);
+  font-weight: 750;
+  padding: 0 var(--cf-space-1);
+}
+
+.diagnostic-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--cf-space-1);
+}
+
+.diagnostic-options .cf-button {
+  flex: 1 1 120px;
+  justify-content: center;
+  min-height: 44px;
+  white-space: normal;
+}
+
+.diagnostic-options .cf-button[aria-pressed="true"] {
+  background: var(--cf-color-accent);
+  border-color: var(--cf-color-accent);
+  color: var(--cf-color-accent-text);
+}
+
+.diagnostic-options .cf-button:focus-visible,
+[data-diagnostic-reset]:focus-visible {
+  outline: 3px solid var(--cf-color-focus);
+  outline-offset: 3px;
+}
+
+.diagnostic-summary {
+  font-weight: 650;
+}
+
+.microphase-diagnostic .cf-alert {
+  margin: 0;
+}
+
+.slide-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--cf-space-2);
+  justify-content: space-between;
+}
+
+@media (max-width: 640px) {
+  .slide-stage {
+    min-height: 0;
+  }
+
+  .slide-progress,
+  .slide-actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .diagnostic-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .navbtn {
+    width: 100%;
+  }
+}

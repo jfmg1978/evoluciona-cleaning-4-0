@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AUPEX · Evoluciona Cleaning 4.0 · ECL-M07-TDI · Bloque 4</title>
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="bloque-theme.css">
+  <script src="../../assets/js/theme-toggle.js?v=2" defer></script>
+<link rel="stylesheet" href="../../assets/css/evoluciona-header.css"></head>
+<body class="block-page block-page--home">
+  <div class="block-shell">
+    <header class="cf-topbar cf-topbar--course block-topbar">
+      <a class="cf-brand" href="../../inicio.html" aria-label="Inicio del Bloque 4">
+        <img class="cf-brand__logo" src="../../documentacion-original/Logo%20tandem.png" alt="Logo Tándem">
+        
+      </a>
+      <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegacion del Bloque 4">
+        <a class="cf-nav__link" href="../../inicio.html" id="navCursoInicio">← Inicio del curso</a>
+        <a class="cf-nav__link is-active" href="inicio.html" aria-current="page">Inicio</a>
+        <a class="cf-nav__link" href="index.html" id="navAula">Aula</a>
+        
+        <a class="cf-nav__link" href="alumno/index.html" id="navAlumno">Alumno</a>
+        <a class="cf-nav__link" href="recursos/index.html" id="navRecursos">Recursos</a>
+      </nav>
+      <button class="cf-button cf-button--secondary theme-toggle" type="button" data-theme-toggle aria-label="Activar modo oscuro" aria-pressed="false">
+        <span data-theme-icon aria-hidden="true">&#9790;</span>
+        <span data-theme-label>Modo oscuro</span>
+      </button>
+    </header>
+
+    <section class="block-hero block-hero--compact">
+      <img class="block-hero-pattern" src="../../assets/branding/evoluciona/escena-limpieza.png" alt="" aria-hidden="true">
+      <span class="cf-chip cf-chip--accent" id="heroBadge">Bloque 4</span>
+      <h1>Supervisión de funcionamiento y detección de incidencias</h1>
+      <p>PENDIENTE: definir tras recibir la ingeniería didáctica.</p>
+    </section>
+
+    <div id="homeMain">
+      <section class="block-access-grid" id="accessGrid">
+        <a class="access-card cf-card cf-card--interactive" href="index.html" id="cardAula">
+          <span class="icon-slot"><img src="../../assets/icons/aula.svg" alt="" aria-hidden="true"></span>
+          <h2>Aula</h2>
+          <p>Secuencia visual para la sesion.</p>
+        </a>
+        
+        <a class="access-card cf-card cf-card--interactive" href="alumno/index.html" id="cardAlumno">
+          <span class="icon-slot"><img src="../../assets/icons/alumno.svg" alt="" aria-hidden="true"></span>
+          <h2>Alumno</h2>
+          <p>Ficha, flashcards, casos, mini test y mapa mental.</p>
+        </a>
+        <a class="access-card cf-card cf-card--interactive" href="recursos/index.html" id="cardRecursos">
+          <span class="icon-slot"><img src="../../assets/icons/recursos.svg" alt="" aria-hidden="true"></span>
+          <h2>Recursos</h2>
+          <p>Indice de materiales y artefactos del bloque.</p>
+        </a>
+      </section>
+    </div>
+  </div>
+  <script src="data/bloque4.js"></script>
+  <script>
+    (() => {
+      const data = window.EDUSDK_BLOQUE || {};
+      const perfil = data.perfil_pedagogico || "";
+      if (!perfil) return; // Legacy: conservacion exacta del comportamiento anterior
+
+      const recursos = new Set(data.recursos_seleccionados || []);
+      const recursosCurso = new Set(data.recursos_curso || []);
+      const hasProfesor = recursos.has('profesor') || recursosCurso.has('profesor') || recursosCurso.has('profesor_plus');
+      const hasRecursos = recursos.size > 0 || recursosCurso.size > 0;
+
+      const navAula = document.getElementById('navAula');
+      const navProfesor = document.getElementById('navProfesor');
+      const navRecursos = document.getElementById('navRecursos');
+      const cardAula = document.getElementById('cardAula');
+      const cardProfesor = document.getElementById('cardProfesor');
+      const cardAlumno = document.getElementById('cardAlumno');
+      const cardRecursos = document.getElementById('cardRecursos');
+      const heroBadge = document.getElementById('heroBadge');
+      const homeMain = document.getElementById('homeMain');
+
+      if (perfil === 'PATHWAY_PRACTICO') {
+        const pw = data.pathway || {};
+        const isCierre = pw.es_cierre;
+        const isAmp = pw.es_ampliacion;
+
+        if (heroBadge) {
+          heroBadge.textContent = isCierre ? 'Proyecto final' : (isAmp ? 'Ampliacion opcional' : 'Experiencia practica');
+        }
+        if (navAula) navAula.textContent = 'Experiencia';
+        if (navProfesor && !hasProfesor) navProfesor.remove();
+        if (navRecursos && !hasRecursos) navRecursos.remove();
+
+        const observable = pw.resultado_observable || data.resultado_observable || '';
+        const comprobacion = pw.comprobacion || data.comprobacion || '';
+        const siguiente = pw.siguiente_unidad;
+        const siguienteTitulo = pw.siguiente_titulo || 'Siguiente experiencia';
+        const anterior = pw.anterior_unidad;
+        const anteriorTitulo = pw.anterior_titulo || 'Experiencia anterior';
+        const recorrido = (pw.recorrido && pw.recorrido.principal) || [];
+        const ampliaciones = (pw.recorrido && pw.recorrido.ampliaciones) || [];
+
+        homeMain.innerHTML = `
+          <section class="cf-panel" style="display:grid;gap:var(--cf-space-3);margin-bottom:var(--cf-space-4);">
+            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:var(--cf-space-2);">
+              <div>
+                <span class="cf-chip cf-chip--success">${isCierre ? 'Cierre del recorrido' : (isAmp ? 'Ampliacion' : 'Recorrido practico')}</span>
+                <h2 style="margin:var(--cf-space-2) 0 0;font-size:1.35rem;">${observable ? 'Resultado observable: ' + observable : 'Capacidades y resultados observables'}</h2>
+              </div>
+              <a class="cf-button cf-button--primary" href="index.html" style="padding:10px 22px;font-weight:700;">Empezar experiencia</a>
+            </div>
+            ${comprobacion ? `<p style="color:var(--cf-color-text-muted);margin:0;"><strong>Comprobacion:</strong> ${comprobacion}</p>` : ''}
+          </section>
+
+          ${recorrido.length > 1 ? `
+            <section class="cf-panel" style="margin-bottom:var(--cf-space-4);">
+              <h3 style="margin:0 0 var(--cf-space-3);font-size:1.05rem;">Recorrido practico</h3>
+              <div style="display:flex;gap:var(--cf-space-2);flex-wrap:wrap;align-items:center;">
+                ${recorrido.map((u, i) => {
+                  const isCurrent = u.id === (pw.unidad_id || data.slug);
+                  const isUnitCierre = u.id === (pw.recorrido && pw.recorrido.cierre);
+                  return `
+                    <a href="../${u.id}/inicio.html" class="cf-card" style="padding:8px 12px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;border:${isCurrent ? '2px solid var(--cf-color-accent)' : 'var(--cf-border-width) solid var(--cf-color-border)'};background:${isCurrent ? 'var(--cf-color-surface)' : 'var(--cf-color-surface-muted)'};">
+                      <span class="cf-chip ${isCurrent ? 'cf-chip--accent' : 'cf-chip--neutral'}" style="font-size:.72rem;">${isUnitCierre ? 'Cierre' : (i + 1)}</span>
+                      <span style="font-weight:${isCurrent ? '700' : '500'};font-size:.88rem;">${u.titulo || u.id}</span>
+                    </a>
+                  `;
+                }).join('<span style="color:var(--cf-color-text-muted);font-weight:bold;">→</span>')}
+              </div>
+              ${ampliaciones.length > 0 ? `
+                <div style="margin-top:var(--cf-space-3);padding-top:var(--cf-space-3);border-top:var(--cf-border-width) solid var(--cf-color-border);">
+                  <span class="cf-chip cf-chip--neutral" style="margin-bottom:var(--cf-space-2);">Ampliaciones opcionales</span>
+                  <div style="display:flex;gap:var(--cf-space-2);flex-wrap:wrap;margin-top:var(--cf-space-2);">
+                    ${ampliaciones.map(a => `
+                      <a href="../${a.id}/inicio.html" class="cf-card" style="padding:6px 10px;text-decoration:none;font-size:.82rem;border:var(--cf-border-width) solid var(--cf-color-border);">
+                        + ${a.titulo || a.id}
+                      </a>
+                    `).join('')}
+                  </div>
+                </div>
+              ` : ''}
+            </section>
+          ` : ''}
+
+          <section style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:var(--cf-space-3);">
+            <div>
+              ${anterior ? `<a class="cf-button cf-button--secondary" href="../${anterior}/inicio.html">← Anterior: ${anteriorTitulo}</a>` : ''}
+            </div>
+            <div>
+              ${siguiente ? `<a class="cf-button cf-button--primary" href="../${siguiente}/inicio.html">Continuar: ${siguienteTitulo} →</a>` : (isCierre ? `<span class="cf-chip cf-chip--success">Cierre del recorrido principal</span>` : '')}
+            </div>
+          </section>
+        `;
+      } else if (perfil === 'CERTIFICACION') {
+        if (!hasProfesor) {
+          if (navProfesor) navProfesor.remove();
+          if (cardProfesor) cardProfesor.remove();
+        }
+        if (!hasRecursos) {
+          if (navRecursos) navRecursos.remove();
+          if (cardRecursos) cardRecursos.remove();
+        }
+        if (cardAlumno) {
+          const items = [];
+          if (recursos.has('casos')) items.push('Casos');
+          if (recursos.has('test') || recursos.has('mini_test')) items.push('Test');
+          if (recursos.has('flashcards')) items.push('Flashcards');
+          if (recursos.has('mapa_mental')) items.push('Mapa mental');
+          const p = cardAlumno.querySelector('p');
+          if (p) p.textContent = items.length ? 'Ficha, ' + items.join(', ').toLowerCase() + '.' : 'Ficha y contenidos de estudio.';
+        }
+      }
+    })();
+  </script>
+</body>
+</html>
