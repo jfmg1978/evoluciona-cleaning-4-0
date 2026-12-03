@@ -60,3 +60,10 @@ Archivos de implementación: `bloques/bloque2/script.js`, `bloques/bloque2/style
 - Para Bloque 7 faltan decisión BYOD/dispositivos, cuentas y herramientas digitales, datos ficticios autorizados y definición de privacidad.
 
 Consultar el detalle por bloque en [`MICROFASES.md`](MICROFASES.md). No avanzar a la microfase 2.2 hasta recibir revisión.
+
+## Modo oscuro RETIRADO (decisión de la persona, 03/12/2026) — instrucción para cualquier agente
+
+- El taller tiene **solo modo claro**. Se han retirado el selector «Modo oscuro», el script `assets/js/theme-toggle.js`, los estilos `[data-theme="dark"]` / `prefers-color-scheme: dark` y los estilos del botón; cada página fija `<meta name="color-scheme" content="light">`.
+- **No recuperar** el selector de tema, ni estilos, ni controles, ni lógica de modo oscuro (tampoco en páginas nuevas). `tests/test_base_taller.py` lo comprueba en cada entrega.
+- Validación en navegador: siempre solo en modo claro, escritorio (1440×900) y móvil (390×844); la herramienta del supervisor fuerza el esquema oscuro del sistema para detectar cualquier regresión.
+- Se conservan los cambios visuales terminados: cabecera compacta, composición horizontal del logo y ampliación de logos del pie.

@@ -81,3 +81,10 @@ Ingeniería: [`documentacion-original/ingenieria-didactica-bloque7.md`](document
 ## Criterio para avanzar
 
 Cada microfase se revisa antes de iniciar la siguiente. La revisión debe confirmar trazabilidad, adecuación al recurso seleccionado y ausencia de afirmaciones sin fuente. Las actividades prácticas con equipos, seguridad, mantenimiento o herramientas externas quedan bloqueadas hasta resolver sus fuentes, permisos, disponibilidad y modalidad. El cierre de cada bloque requerirá comprobar sus recursos seleccionados, estructura, navegación, funcionamiento y presentación; una comprobación técnica no implica validación pedagógica ni publicación.
+
+## Modo oscuro RETIRADO (decisión de la persona, 03/12/2026) — instrucción para cualquier agente
+
+- El taller tiene **solo modo claro**. Se han retirado el selector «Modo oscuro», el script `assets/js/theme-toggle.js`, los estilos `[data-theme="dark"]` / `prefers-color-scheme: dark` y los estilos del botón; cada página fija `<meta name="color-scheme" content="light">`.
+- **No recuperar** el selector de tema, ni estilos, ni controles, ni lógica de modo oscuro (tampoco en páginas nuevas). `tests/test_base_taller.py` lo comprueba en cada entrega.
+- Validación en navegador: siempre solo en modo claro, escritorio (1440×900) y móvil (390×844); la herramienta del supervisor fuerza el esquema oscuro del sistema para detectar cualquier regresión.
+- Se conservan los cambios visuales terminados: cabecera compacta, composición horizontal del logo y ampliación de logos del pie.

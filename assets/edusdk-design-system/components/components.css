@@ -1,5 +1,4 @@
 .cf-button,
-.theme-toggle,
 .cf-card,
 .cf-panel,
 .cf-chip,
@@ -49,7 +48,6 @@ body {
 }
 
 .cf-button:focus-visible,
-.theme-toggle:focus-visible,
 .cf-card--interactive:focus-visible,
 .cf-card--media a:focus-visible,
 .cf-nav__link:focus-visible,
@@ -64,16 +62,6 @@ body {
   cursor: not-allowed;
   opacity: 0.58;
   transform: none;
-}
-
-.theme-toggle {
-  white-space: nowrap;
-}
-
-.theme-toggle [data-theme-icon] {
-  display: inline-flex;
-  font-size: 1.05em;
-  line-height: 1;
 }
 
 .cf-button--primary {
@@ -315,11 +303,6 @@ body {
   opacity: 0.16;
   position: absolute;
   width: 100%;
-}
-
-[data-theme="dark"] .cf-center-hero__pattern {
-  mix-blend-mode: screen;
-  opacity: 0.10;
 }
 
 .cf-center-hero__content {
@@ -616,24 +599,6 @@ body {
   background: rgba(255, 255, 255, 0.12);
   border-color: rgba(255, 255, 255, 0.25);
   color: #ffffff;
-}
-
-.cf-topbar--on-dark .theme-toggle {
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  box-shadow: none;
-  color: #ffffff;
-}
-
-.cf-topbar--on-dark .theme-toggle:hover {
-  background: rgba(255, 255, 255, 0.14);
-  border-color: rgba(255, 255, 255, 0.28);
-  color: #ffffff;
-}
-
-.cf-topbar--on-dark .theme-toggle:focus-visible {
-  outline: 2px solid var(--cf-color-accent);
-  outline-offset: 2px;
 }
 
 /* Footer institucional: faja ligera, centrada, sin caja pesada.
@@ -1169,25 +1134,6 @@ body {
 
 .course-home .cf-center-hero__subtitle {
   max-width: 600px;
-}
-
-[data-theme="dark"] .course-home .cf-center-hero {
-  background:
-    radial-gradient(circle at 88% 18%, rgba(245, 138, 0, 0.22) 0 9%, transparent 10%),
-    radial-gradient(circle at 12% 92%, rgba(143, 209, 159, 0.13) 0 13%, transparent 14%),
-    linear-gradient(135deg, #102518 0%, #173421 58%, #21482d 100%);
-  border-color: rgba(143, 209, 159, 0.35);
-  box-shadow: inset 0 -14px 0 rgba(255, 201, 40, 0.06), 0 18px 42px rgba(0, 0, 0, 0.22);
-}
-
-[data-theme="dark"] .course-home .cf-center-hero::before {
-  border-color: rgba(143, 209, 159, 0.18);
-  opacity: 0.35;
-}
-
-[data-theme="dark"] .course-home .cf-center-hero::after {
-  border-color: rgba(245, 138, 0, 0.22);
-  opacity: 0.5;
 }
 
 @media (max-width: 640px) {
