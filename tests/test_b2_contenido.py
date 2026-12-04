@@ -31,20 +31,33 @@ def _leer_json(ruta: Path) -> dict:
         return json.load(f)
 
 
-def _texto_prohibido(contenido: str) -> bool:
-    """Devuelve True si hay algún texto prohibido (regla 3)."""
-    prohibidos = [
-        "Contenido provisional",
-        "PENDIENTE",
-        "Sustituir por datos validados",
-        "lorem",
-        "lorem ipsum",
-    ]
+PROHIBIDOS_REGLA3 = ("Contenido provisional", "PENDIENTE: definir", "Sustituir por datos validados", "lorem", "recurso de muestra")
+# Claves de validación docente: aíslan dudas reales de la ingeniería y pueden citar su texto.
+CLAVES_VALIDACION = ("pendientes_validacion",)
+DATOS = ("data/bloque2.json", "data/bloque2.js", "data/seleccion-pedagogica.json")
+
+
+def _textos_prohibidos(contenido: str) -> list:
+    """Frases literales de la regla 3 presentes en un texto (sin distinguir mayúsculas)."""
     bajo = contenido.lower()
-    for p in prohibidos:
-        if p.lower() in bajo:
-            return True
-    return False
+    return [p for p in PROHIBIDOS_REGLA3 if p.lower() in bajo]
+
+
+def _textos_prohibidos_en_datos(valor, ruta="$") -> list:
+    """(ruta, frase) de la regla 3 en los VALORES de un JSON. No revisa nombres de claves; exceptúa la lista
+    ``pendientes_validacion`` y el ``motivo`` de un elemento con ``requiere_validacion: true``."""
+    hallazgos = []
+    if isinstance(valor, dict):
+        for clave, sub in valor.items():
+            if clave in CLAVES_VALIDACION or (clave == "motivo" and valor.get("requiere_validacion") is True):
+                continue
+            hallazgos += _textos_prohibidos_en_datos(sub, f"{ruta}.{clave}")
+    elif isinstance(valor, list):
+        for i, sub in enumerate(valor):
+            hallazgos += _textos_prohibidos_en_datos(sub, f"{ruta}[{i}]")
+    elif isinstance(valor, str):
+        hallazgos += [(ruta, p) for p in _textos_prohibidos(valor)]
+    return hallazgos
 
 
 # ── clases de prueba ────────────────────────────────────────────────────────
@@ -84,26 +97,37 @@ class TestArchivoJSIdentico(unittest.TestCase):
 
 
 class TestTextoProhibido(unittest.TestCase):
-    """Comprueba que no haya textos prohibidos en bloques/bloque/ (regla 3)."""
+    """Comprueba que no haya textos prohibidos (regla 3) en bloques/bloque2/, también en sus datos."""
+
+    def test_detector_encuentra_relleno_y_respeta_la_validacion_docente(self):
+        """El detector señala un relleno real y no las dudas aisladas para validación docente."""
+        self.assertEqual(_textos_prohibidos_en_datos({"slides": [{"titulo": "Contenido provisional"}]}),
+                         [("$.slides[0].titulo", "Contenido provisional")])
+        self.assertEqual(_textos_prohibidos_en_datos({"pendientes_validacion": [{"texto": "PENDIENTE: definir el descanso"}],
+                                                      "x": {"requiere_validacion": True, "motivo": "PENDIENTE: definir"}}), [])
+        self.assertEqual(_textos_prohibidos("siguen pendientes de validación"), [])
+        self.assertEqual(_textos_prohibidos("PENDIENTE: definir tras recibir la ingeniería"), ["PENDIENTE: definir"])
 
     def test_sin_textos_prohibidos_en_bloque2(self):
-        """No hay textos prohibidos 'Contenido provisional', 'PENDIENTE', etc. en bloques/bloque2/."""
-        textos_b2 = B2.rglob("*")
-        for f in textos_b2:
-            if not f.is_file():
+        """Ningún texto prohibido en las páginas y recursos de bloques/bloque2/ (los datos se revisan aparte)."""
+        for f in B2.rglob("*"):
+            if not f.is_file() or f.suffix in (".png", ".jpg", ".jpeg", ".webp", ".svg", ".ico", ".pdf", ".zip"):
                 continue
-            rel = f.relative_to(RAIZ).as_posix()
-            if any(rel.startswith(e) for e in EXCLUIR):
+            rel = f.relative_to(B2).as_posix()
+            if rel in DATOS:
                 continue
-            try:
-                contenido = f.read_text(encoding="utf-8", errors="replace")
-            except Exception:
-                continue
-            if _texto_prohibido(contenido):
-                self.fail(
-                    f"Texto prohibido encontrado en {rel}: "
-                    f"contiene términos no validados"
-                )
+            encontrados = _textos_prohibidos(f.read_text(encoding="utf-8", errors="replace"))
+            self.assertEqual(encontrados, [], f"Texto prohibido en bloques/bloque2/{rel}")
+
+    def test_sin_textos_prohibidos_en_los_datos(self):
+        """Ningún texto prohibido en los valores de bloque2.json, su .js y seleccion-pedagogica.json."""
+        for rel in DATOS:
+            ruta = B2 / rel
+            self.assertTrue(ruta.exists(), f"No encontrado: {ruta}")
+            texto = ruta.read_text(encoding="utf-8")
+            if rel.endswith(".js"):
+                texto = texto[texto.index("{"):texto.rindex("}") + 1]
+            self.assertEqual(_textos_prohibidos_en_datos(json.loads(texto)), [], rel)
 
 
 class TestCodigosRA(unittest.TestCase):

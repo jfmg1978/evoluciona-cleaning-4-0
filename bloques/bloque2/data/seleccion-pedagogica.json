@@ -4,33 +4,77 @@
     "bloque2"
   ],
   "unidad_id": "bloque2",
-  "titulo": "Identificación de componentes de dispositivos auxiliares de limpieza",
+  "titulo": "Identificación de componentes: sensores, actuadores, batería, carga, ruedas, depósitos, avisos y mantenimiento básico",
   "resultado_observable": "Identifica, localiza y describe la función de los subsistemas externos e interactivos de un robot auxiliar de limpieza (sensores, actuadores, baterías, tracción, depósitos e interfaces de comunicación), aplicando exclusivamente tareas de mantenimiento preventivo de primer nivel sin manipulación interna de componentes.",
   "comprobacion": "Participa en el rally diagnóstico, las actividades de localización de sensores y actuadores, la verificación de seguridad eléctrica, el manejo de depósitos e interfaz, y la práctica de mantenimiento básico, cumplimentando las fichas de cotejo y la rúbrica de evaluación.",
   "es_cierre": false,
   "es_ampliacion": false,
-  "siguiente_unidad": null,
-  "siguiente_titulo": null,
-  "anterior_unidad": null,
-  "anterior_titulo": null,
-  "recursos_seleccionados": [
-    "presentacion",
-    "fichas",
-    "simulador"
-  ],
+  "siguiente_unidad": "bloque3",
+  "siguiente_titulo": "Puesta en marcha supervisada de dispositivos básicos o simuladores",
+  "anterior_unidad": "bloque1",
+  "anterior_titulo": "Robótica auxiliar en limpieza: usos, límites y supervisión humana",
+  "recursos_seleccionados": [],
   "recursos_curso": [],
-  "recursos_detalle": [
-    {
-      "tipo": "presentacion",
-      "ruta": "index.html"
-    },
-    {
-      "tipo": "fichas",
-      "ruta": "data/fichas.json"
-    },
-    {
-      "tipo": "simulador",
-      "ruta": "data/simulador.json"
-    }
-  ]
+  "recursos_detalle": [],
+  "recorrido": {
+    "principal": [
+      {
+        "id": "bloque1",
+        "titulo": "Robótica auxiliar en limpieza: usos, límites y supervisión humana"
+      },
+      {
+        "id": "bloque2",
+        "titulo": "Identificación de componentes: sensores, actuadores, batería, carga, ruedas, depósitos, avisos y mantenimiento básico",
+        "resultado_observable": "Identifica, localiza y describe la función de los subsistemas externos e interactivos de un robot auxiliar de limpieza (sensores, actuadores, baterías, tracción, depósitos e interfaces de comunicación), aplicando exclusivamente tareas de mantenimiento preventivo de primer nivel sin manipulación interna de componentes.",
+        "comprobacion": "Participa en el rally diagnóstico, las actividades de localización de sensores y actuadores, la verificación de seguridad eléctrica, el manejo de depósitos e interfaz, y la práctica de mantenimiento básico, cumplimentando las fichas de cotejo y la rúbrica de evaluación."
+      },
+      {
+        "id": "bloque3",
+        "titulo": "Puesta en marcha supervisada de dispositivos básicos o simuladores"
+      },
+      {
+        "id": "bloque4",
+        "titulo": "Supervisión de funcionamiento y detección de incidencias"
+      },
+      {
+        "id": "bloque5",
+        "titulo": "Seguridad en el uso de dispositivos eléctricos y electrónicos"
+      },
+      {
+        "id": "bloque6",
+        "titulo": "Comparación entre limpieza manual, mecanizada y apoyada por tecnología"
+      },
+      {
+        "id": "bloque7",
+        "titulo": "Registro digital de pruebas, incidencias y resultados"
+      }
+    ],
+    "cierre": "bloque7",
+    "ampliaciones": []
+  },
+  "resolucion": {
+    "generados": [
+      "bloque base (inicio, aula, alumno, recursos, datos)"
+    ],
+    "pendientes": [],
+    "no_aplica": [
+      "presentacion",
+      "profesor",
+      "profesor_plus",
+      "copiloto_profesor",
+      "flashcards",
+      "test",
+      "mini_test",
+      "casos",
+      "practicas",
+      "guia_rapida",
+      "prompts",
+      "mapa_mental",
+      "simulacro",
+      "examen_final",
+      "laboratorio",
+      "proyecto",
+      "reto"
+    ]
+  }
 }
