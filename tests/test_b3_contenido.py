@@ -66,6 +66,50 @@ class SinTextosProhibidosTest(unittest.TestCase):
                         )
 
 
+PROHIBIDOS_REGLA3 = ("Contenido provisional", "PENDIENTE: definir", "Sustituir por datos validados", "lorem", "recurso de muestra")
+# Claves de validación docente: aíslan dudas reales de la ingeniería y pueden citar su texto («pendiente de confirmación»…).
+CLAVES_VALIDACION = ("pendientes_validacion",)
+
+
+def textos_prohibidos_en_datos(valor, ruta="$"):
+    """Lista de (ruta, patrón) con textos prohibidos (regla 3) en los VALORES de un JSON. No se revisan los nombres de las
+    claves; se exceptúa la lista ``pendientes_validacion`` y el ``motivo`` de un elemento con ``requiere_validacion: true``."""
+    hallazgos = []
+    if isinstance(valor, dict):
+        for clave, sub in valor.items():
+            if clave in CLAVES_VALIDACION or (clave == "motivo" and valor.get("requiere_validacion") is True):
+                continue
+            hallazgos += textos_prohibidos_en_datos(sub, f"{ruta}.{clave}")
+    elif isinstance(valor, list):
+        for i, sub in enumerate(valor):
+            hallazgos += textos_prohibidos_en_datos(sub, f"{ruta}[{i}]")
+    elif isinstance(valor, str):
+        hallazgos += [(ruta, p) for p in PROHIBIDOS_REGLA3 if p.lower() in valor.lower()]
+    return hallazgos
+
+
+class SinTextosProhibidosEnDatosTest(unittest.TestCase):
+    """Comprueba la regla 3 también en los datos del bloque (JSON y su .js), donde vive el contenido."""
+
+    def test_detector_encuentra_relleno_y_respeta_la_validacion_docente(self):
+        """El detector señala un relleno real y no señala las dudas aisladas para validación docente."""
+        self.assertEqual(textos_prohibidos_en_datos({"slides": [{"titulo": "Contenido provisional"}]}),
+                         [("$.slides[0].titulo", "Contenido provisional")])
+        self.assertEqual(textos_prohibidos_en_datos({"pendientes_validacion": ["PENDIENTE: definir el descanso"],
+                                                     "x": {"requiere_validacion": True, "motivo": "PENDIENTE: definir"}}), [])
+        self.assertTrue(textos_prohibidos_en_datos({"x": {"requiere_validacion": False, "motivo": "lorem"}}))
+
+    def test_sin_textos_prohibidos_en_los_datos(self):
+        """Ningún texto prohibido en bloque3.json, seleccion-pedagogica.json ni en el objeto de bloque3.js."""
+        for nombre in ("bloque3.json", "seleccion-pedagogica.json", "bloque3.js"):
+            ruta = DATA / nombre
+            self.assertTrue(ruta.exists(), "No encontrado: " + str(ruta))
+            texto = ruta.read_text(encoding="utf-8")
+            if nombre.endswith(".js"):
+                texto = texto[texto.index("{"):texto.rindex("}") + 1]
+            self.assertEqual(textos_prohibidos_en_datos(json.loads(texto)), [], nombre)
+
+
 class CodosRATest(unittest.TestCase):
     """Comprueba que cada código RA de la ingeniería esté en resultados_aprendizaje."""
 

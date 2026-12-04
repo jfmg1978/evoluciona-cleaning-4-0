@@ -94,7 +94,7 @@
       "objetivo": "Comprobar el estado de la batería, depósitos, sensores y desbloqueos mecánicos antes del encendido",
       "guion": "Docente explica el checklist pre-servicio según manuales oficiales (KIRA B 50, iRobot) y supervisa la inspección física del alumnado en grupos.",
       "pregunta": "¿Cuál es el primer paso antes de pulsar el botón de inicio?",
-      "fuente": "Ingeniería Bloque 3 §1"
+      "fuente": "Ingeniería Bloque 3 §2.1"
     },
     {
       "id": 2,
@@ -130,11 +130,11 @@
     },
     {
       "id": 6,
-      "titulo": "Propósito del Bloque 3: Puesta en Marcha Supervisada",
-      "objetivo": "Capacitar al personal operativo en secuencia completa de puesta en marcha segura",
-      "guion": "Docente presenta el propósito del bloque: autonomía y seguridad en la secuencia completa de puesta en marcha de un robot auxiliar de limpieza, conforme a manuales oficiales y normas de PRL.",
-      "pregunta": "¿Qué capacidades desarrolla este bloque en personal sin conocimientos previos de robótica?",
-      "fuente": "Ingeniería Bloque 3 §1"
+      "titulo": "Puesta en marcha según la categoría de robot",
+      "objetivo": "Comparar la secuencia de puesta en marcha de un robot profesional fregador, uno doméstico u ofimático y un simulador virtual, fase por fase",
+      "guion": "Docente recorre la matriz comparativa fase por fase (comprobación previa, punto de arranque, selección de servicio, delimitación de zona, parada de emergencia y supervisión) para la Kärcher KIRA B 50, la iRobot Roomba y el simulador Webots / Create 3, y pide al alumnado localizar en cada equipo el gesto equivalente.",
+      "pregunta": "¿Cómo se detiene de inmediato cada uno de los tres tipos de equipo y qué hay que hacer antes de reanudar?",
+      "fuente": "Ingeniería Bloque 3 §3"
     }
   ],
   "pendientes_validacion": [
