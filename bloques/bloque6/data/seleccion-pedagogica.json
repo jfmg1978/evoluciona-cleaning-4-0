@@ -5,8 +5,11 @@
   ],
   "unidad_id": "bloque6",
   "titulo": "Comparación entre limpieza manual, mecanizada y apoyada por tecnología",
-  "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-  "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+  "descripcion": "Análisis comparativo, técnico y económico de la limpieza manual tradicional, la limpieza mecanizada guiada y la limpieza robotizada o asistida por tecnología.",
+  "fuente": "Ingeniería Bloque 6 §1",
+  "resultado_observable": "Compara los parámetros técnicos, los rendimientos en superficie (m²/h) y los consumos de la limpieza manual, mecanizada guiada y robotizada, evalúa su impacto ergonómico y económico, y justifica la asignación de zonas y métodos en un supuesto de reorganización de un servicio de limpieza.",
+  "comprobacion": "Resuelve el supuesto integrador de la Terminal Logística Sur asignando un método a cada zona, calculando el tiempo estimado de fregado de la nave con el robot, planificando el trabajo en paralelo y estableciendo las medidas de seguridad e inspección previa, con la rúbrica de cuatro niveles de la ingeniería.",
+  "fuente_resultado": "Ingeniería Bloque 6 §1 y §5 (Actividad 5)",
   "es_cierre": false,
   "es_ampliacion": false,
   "siguiente_unidad": "bloque7",
@@ -21,44 +24,44 @@
       {
         "id": "bloque1",
         "titulo": "Robótica auxiliar en limpieza: usos, límites y supervisión humana",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "",
+        "comprobacion": ""
       },
       {
         "id": "bloque2",
         "titulo": "Identificación de componentes: sensores, actuadores, batería, carga, ruedas, depósitos, avisos y mantenimiento básico",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "",
+        "comprobacion": ""
       },
       {
         "id": "bloque3",
         "titulo": "Puesta en marcha supervisada de dispositivos básicos o simuladores",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "",
+        "comprobacion": ""
       },
       {
         "id": "bloque4",
         "titulo": "Supervisión de funcionamiento y detección de incidencias",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "",
+        "comprobacion": ""
       },
       {
         "id": "bloque5",
         "titulo": "Seguridad en el uso de dispositivos eléctricos y electrónicos",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "",
+        "comprobacion": ""
       },
       {
         "id": "bloque6",
         "titulo": "Comparación entre limpieza manual, mecanizada y apoyada por tecnología",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "Compara los parámetros técnicos, los rendimientos en superficie (m²/h) y los consumos de la limpieza manual, mecanizada guiada y robotizada, evalúa su impacto ergonómico y económico, y justifica la asignación de zonas y métodos en un supuesto de reorganización de un servicio de limpieza.",
+        "comprobacion": "Resuelve el supuesto integrador de la Terminal Logística Sur asignando un método a cada zona, calculando el tiempo estimado de fregado de la nave con el robot, planificando el trabajo en paralelo y estableciendo las medidas de seguridad e inspección previa, con la rúbrica de cuatro niveles de la ingeniería."
       },
       {
         "id": "bloque7",
         "titulo": "Registro digital de pruebas, incidencias y resultados",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "",
+        "comprobacion": ""
       }
     ],
     "cierre": "bloque7",
@@ -88,5 +91,28 @@
       "proyecto",
       "reto"
     ]
-  }
+  },
+  "pendientes_validacion": [
+    {
+      "decision": "Cómputo de los descansos pedagógicos",
+      "texto": "Confirmar si los dos descansos de 15 minutos (30 minutos en total) quedan incluidos dentro de las 7,0 horas (420 minutos) asignadas al Bloque 6.",
+      "requiere_validacion": true,
+      "motivo": "La ingeniería indica que la inclusión de los 30 minutos de descanso dentro del cómputo de las 7,0 horas es una propuesta didáctica pendiente de confirmación por la jefatura de estudios.",
+      "fuente": "Ingeniería Bloque 6 §4 y §9"
+    },
+    {
+      "decision": "Disponibilidad de robot físico o alternativas virtuales",
+      "texto": "Validar si el centro dispone de una fregadora robotizada industrial para las prácticas o si se aplican las alternativas sin robot físico basadas en Webots, hojas de cálculo y láminas técnicas.",
+      "requiere_validacion": true,
+      "motivo": "La ingeniería condiciona las alternativas a que el centro no disponga de fregadoras robotizadas industriales físicas.",
+      "fuente": "Ingeniería Bloque 6 §6"
+    },
+    {
+      "decision": "Producción y validación de materiales de soporte",
+      "texto": "Confirmar la elaboración del guión docente, la unidad didáctica teórica, las fichas 6.0 a 6.5, el calculador de tiempos y costes y el set de láminas comparativas.",
+      "requiere_validacion": true,
+      "motivo": "La ingeniería enumera estos materiales como materiales a producir para EduSDK, sin que esta fase los genere.",
+      "fuente": "Ingeniería Bloque 6 §8"
+    }
+  ]
 }
