@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Prácticas · Bloque 6 · Evoluciona Cleaning 4.0</title>
+  <link rel="stylesheet" href="../../../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="../../bloque-theme.css">
+  <link rel="stylesheet" href="../../../../assets/css/evoluciona-header.css">
+  <style>
+    main { max-width: 62rem; margin: auto; padding: 1.25rem; }
+    .ficha { margin: 1rem 0; padding: 1rem; border: 1px solid #ccd5df; border-radius: .65rem; background: #fff; }
+    .datos { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #aeb9c5; padding: .55rem; text-align: left; vertical-align: top; }
+    th { background: #edf2f7; }
+    .nota { border-left: .3rem solid #49739b; padding: .7rem 1rem; background: #eef5fb; }
+    .respuesta { min-height: 4rem; border-bottom: 1px solid #8291a0; }
+    @media print { nav, .no-imprimir { display: none; } body { background: #fff; } .ficha { break-inside: avoid; } }
+  </style>
+</head>
+<body class="block-page block-page--resources">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="../../inicio.html">Evoluciona Cleaning 4.0 · Bloque 6</a>
+    <nav class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegación del Bloque 6">
+      <a class="cf-nav__link" href="../../inicio.html">Inicio</a>
+      <a class="cf-nav__link" href="../../index.html">Aula</a>
+      <a class="cf-nav__link" href="../../alumno/index.html">Alumno</a>
+      <a class="cf-nav__link" href="../index.html">Recursos</a>
+      <a class="cf-nav__link is-active" href="index.html" aria-current="page">Prácticas</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Cuaderno de prácticas · comparar y decidir</h1>
+    <p>Trabaja con los datos de la ingeniería didáctica del Bloque 6. Registra las hipótesis, unidades y decisiones; los valores de fabricante son referencias y el rendimiento real depende del espacio y de la operación.</p>
+    <p class="nota"><strong>Seguridad:</strong> no se necesita manejar maquinaria real. Si se realiza una demostración, el personal docente aplica la evaluación de riesgos del centro y las instrucciones del fabricante. No se entra con un robot en escaleras, zonas estrechas u obstáculos sin acondicionar.</p>
+
+    <section class="ficha" id="actividad-0">
+      <h2>Actividad 0 · Matriz diagnóstica (30 min)</h2>
+      <p>En parejas, asignad método manual, mecanizado o robotizado a estas tareas y anotad una razón: limpiar una escalera; fregar un pasillo diáfano largo; desinfectar un teclado; atender un derrame; fregar una gran superficie fuera de hora punta; limpiar una esquina detrás de mobiliario.</p>
+      <p><strong>Cierre:</strong> elegid una tarea para la que combinaríais métodos y explicad qué criterio decidió la elección.</p>
+      <p class="respuesta" aria-label="Espacio de respuesta"></p>
+    </section>
+
+    <section class="ficha" id="actividad-1">
+      <h2>Actividad 1 · Rendimientos y tiempos (60 min)</h2>
+      <p>Fórmula de referencia: tiempo (h) = superficie (m²) ÷ rendimiento (m²/h). Para 3.000 m², comparad fregado manual a 150 m²/h, mecanizado guiado a 1.200 m²/h y robot con rendimiento práctico a 1.833 m²/h. Separad horas de máquina de dedicación de la persona.</p>
+      <div class="datos"><table><caption>Hoja de cálculo</caption><thead><tr><th>Método</th><th>Rendimiento supuesto</th><th>Operación</th><th>Tiempo calculado</th><th>Factores reales que añadir</th></tr></thead><tbody>
+        <tr><th>Manual</th><td>150 m²/h</td><td>3.000 ÷ 150</td><td>20 h-persona</td><td>Reposición de agua, descansos, geometría, secado</td></tr>
+        <tr><th>Mecanizado guiado</th><td>1.200 m²/h</td><td>3.000 ÷ 1.200</td><td>2,5 h-persona</td><td>Giros, accesos, desplazamientos, preparación</td></tr>
+        <tr><th>Robotizado</th><td>1.833 m²/h práctico</td><td>3.000 ÷ 1.833</td><td>≈1,64 h-máquina</td><td>Preparación y supervisión ≈0,25 h; depósitos y sensores</td></tr>
+      </tbody></table></div>
+      <p><strong>Preguntas:</strong> ¿por qué no se usa el valor teórico de 2.365 m²/h como tiempo garantizado? ¿Qué cambia si el área tiene obstáculos o interrupciones?</p>
+    </section>
+
+    <section class="ficha" id="actividad-2">
+      <h2>Actividad 2 · Ergonomía y prevención (75 min)</h2>
+      <p>Completad una observación para cada tarea (mopa y cubo, fregadora guiada, revisión/mantenimiento de robot): postura, repetición, manipulación de cargas, vibración, suelo húmedo y medida preventiva. Relacionad orden y limpieza con NTP 481 y el uso de equipos con RD 1215/1997, consultando la documentación docente vigente.</p>
+      <div class="datos"><table><caption>Lista de cotejo</caption><thead><tr><th>Tarea</th><th>Zona corporal/riesgo</th><th>Medida preventiva</th><th>Riesgo residual</th></tr></thead><tbody><tr><td>Fregado manual</td><td></td><td></td><td></td></tr><tr><td>Guiado de máquina</td><td></td><td></td><td></td></tr><tr><td>Preparar y mantener robot</td><td></td><td></td><td></td></tr></tbody></table></div>
+      <p><strong>Conclusión:</strong> la automatización puede reducir el fregado repetitivo, pero no elimina la manipulación de depósitos, el mantenimiento ni la supervisión.</p>
+    </section>
+
+    <section class="ficha" id="actividad-3">
+      <h2>Actividad 3 · Costes y trabajo en paralelo (60 min)</h2>
+      <p>Diseñad un turno de cuatro horas para un supermercado de 2.000 m². Durante una ruta autónoma hipotética de 1,5 h, organizad tareas humanas de desinfección de cajas y puntos de contacto, cristales, papeleras y aseos. Reservad tiempo para revisar el área y el mantenimiento posterior; no supongáis vigilancia visual continua si el equipo no la exige.</p>
+      <p>Comparad costes con una tabla: horas de persona, amortización/equipo, agua y producto, mantenimiento y calidad/trazabilidad. Si no hay precios validados, dejadlos como variables; no inventéis tarifas.</p>
+      <div class="datos"><table><caption>Plan de turno</caption><thead><tr><th>Franja</th><th>Robot/equipo</th><th>Persona</th><th>Comprobación de seguridad</th></tr></thead><tbody><tr><td>0:00–0:15</td><td>Preparación</td><td>Acondicionar y señalizar</td><td></td></tr><tr><td>0:15–1:45</td><td>Ruta prevista</td><td>Tareas de detalle en otra zona</td><td></td></tr><tr><td>1:45–2:15</td><td>Vaciado, limpieza y carga</td><td>Mantenimiento y registro</td><td></td></tr><tr><td>2:15–4:00</td><td>Reserva/replanificación</td><td>Repasos y tareas asignadas</td><td></td></tr></tbody></table></div>
+    </section>
+
+    <section class="ficha" id="actividad-4">
+      <h2>Actividad 4 · Casos sectoriales (60 min)</h2>
+      <p>Grupos: hospital, aeropuerto/transporte, supermercado o edificio administrativo. Proponed reparto de métodos por zona y justificadlo con tránsito, geometría, higiene, ergonomía, secado, inversión y trazabilidad. Usad los casos de la ingeniería como escenarios didácticos, no como prueba de que una instalación concreta siga usando ese equipo.</p>
+      <p><strong>Entrega del grupo:</strong> una recomendación, una limitación, una medida preventiva y una pregunta que comprobaríais antes de implantarla.</p>
+    </section>
+
+    <section class="ficha" id="actividad-5">
+      <h2>Actividad 5 · Terminal Logística Sur (75 min)</h2>
+      <p><strong>Supuesto ficticio:</strong> nave diáfana de 4.000 m², ocho muelles, oficinas de 300 m², cuatro aseos y dos tramos de escaleras. Recursos hipotéticos: un robot fregador y un equipo manual.</p>
+      <ol>
+        <li>Asignad un método a nave, muelles, oficinas, aseos y escaleras; justificad cada decisión.</li>
+        <li>Calculad el tiempo de máquina de la nave con 1.833 m²/h y añadid por separado la preparación y el mantenimiento.</li>
+        <li>Proponed tareas paralelas para la persona sin duplicar la limpieza de suelos.</li>
+        <li>Antes del inicio, enumerad inspección de ruta, retirada de cables/obstáculos, accesos, señalización, usuarios y procedimiento de parada.</li>
+      </ol>
+      <p class="nota">Cálculo orientativo: 4.000 ÷ 1.833 ≈ 2,18 h-máquina, antes de pausas operativas, preparación, vaciado y mantenimiento. No es una promesa de duración real.</p>
+    </section>
+    <p class="no-imprimir"><a class="cf-button cf-button--secondary" href="../evaluacion/index.html">Ir a evaluación y rúbrica →</a></p>
+  </main>
+</body>
+</html>
