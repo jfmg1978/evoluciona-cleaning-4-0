@@ -71,7 +71,7 @@
 
           <section class="cf-panel" style="background:var(--cf-color-surface-muted);">
             <h2 style="margin:0 0 var(--cf-space-2);font-size:1.1rem;">Resultado observable esperado</h2>
-            <p style="margin:0 0 var(--cf-space-2);font-weight:600;">${esc(observable || 'Completar la practica y generar el resultado observable esperado.')}</p>
+            <p style="margin:0 0 var(--cf-space-2);font-weight:600;">${esc(observable || 'Resultado observable del bloque.')}</p>
             ${comprobacion ? `<p style="color:var(--cf-color-text-muted);margin:0;font-size:.9rem;"><strong>Comprobacion:</strong> ${esc(comprobacion)}</p>` : ''}
           </section>
 
@@ -137,11 +137,11 @@
       <section class="panel cf-panel">
         <span class="cf-chip cf-chip--accent">Ficha</span>
         <h1>${esc(data.bloque || 'Supervisión de funcionamiento y detección de incidencias')}</h1>
-        <p>${esc(data.descripcion || 'Resumen de trabajo pendiente de generar.')}</p>
+        <p>${esc(data.descripcion || 'Descripción del bloque.')}</p>
       </section>
       <section class="panel cf-panel columns">
-        <div><h2>Objetivos</h2><p>Completar con objetivos validados del bloque.</p></div>
-        <div><h2>Ideas clave</h2><p>Completar con los conceptos principales.</p></div>
+        <div><h2>Resultado observable</h2><p>${esc(data.resultado_observable || 'Resultado observable del bloque.')}</p></div>
+        <div><h2>Comprobación</h2><p>${esc(data.comprobacion || 'Comprobación del bloque.')}</p></div>
       </section>
     `;
   }

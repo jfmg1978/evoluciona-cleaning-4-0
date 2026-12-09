@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head><meta name="color-scheme" content="light">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Prácticas del Bloque 2 · AUAUX · Evoluciona Cleaning 4.0</title>
+  <link rel="stylesheet" href="../../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="../bloque-theme.css">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../../../assets/js/course-progress.js" defer></script>
+<link rel="stylesheet" href="../../../assets/css/evoluciona-header.css"></head>
+<body class="block-page block-page--aula">
+  <div class="block-shell">
+    <header class="cf-topbar cf-topbar--course block-topbar">
+      <a class="cf-brand" href="../../../inicio.html" aria-label="Inicio del Bloque 2">
+        <img class="cf-brand__logo" src="../../../documentacion-original/Logo%20tandem.png" alt="Logo Tándem">
+      </a>
+      <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegacion del Bloque 2">
+        <a class="cf-nav__link" href="../../../inicio.html" id="navCursoInicio">← Inicio del curso</a>
+        <a class="cf-nav__link" href="../inicio.html">Inicio</a>
+        <a class="cf-nav__link is-active" href="../index.html" id="navAula" aria-current="page">Aula</a>
+        <a class="cf-nav__link" href="../alumno/index.html" id="navAlumno">Alumno</a>
+        <a class="cf-nav__link" href="index.html" id="navRecursos">Recursos</a>
+      </nav>
+      </header>
+
+    <main class="aula-layout" aria-label="Aula del bloque">
+      <section class="slide-stage cf-panel">
+        <div class="slide-progress cf-progress" aria-label="Progreso de pantallas">
+          <span id="slideCounter" class="cf-chip cf-chip--neutral">1 / 1</span>
+          <div class="progress-wrap cf-progress__track"><div id="slideProgress" class="progress cf-progress__fill"></div></div>
+        </div>
+        <div id="slides" class="slides" aria-live="polite"></div>
+        <div class="slide-actions">
+          <button id="prevSlide" class="cf-button cf-button--secondary navbtn" type="button">Anterior</button>
+          <button id="fullscreenBtn" class="cf-button cf-button--secondary navbtn" type="button">Pantalla completa</button>
+          <button id="nextSlide" class="cf-button cf-button--primary navbtn" type="button">Siguiente</button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="../data/bloque2.js"></script>
+  <script src="../script.js"></script>
+  <script>
+    (() => {
+      const data = window.EDUSDK_BLOQUE || {};
+      const perfil = data.perfil_pedagogico || "";
+      if (!perfil) return;
+
+      const practicas = data.practicas || [];
+      const alternativas = data.alternativas_sin_robot || [];
+
+      main = document.querySelector('main');
+      if (!main) return;
+
+      main.innerHTML = `
+        <article class="cf-panel" style="max-width:800px;margin:0 auto;padding:var(--cf-space-4);">
+          <header style="border-bottom:var(--cf-border-width) solid var(--cf-color-border);padding-bottom:var(--cf-space-3);margin-bottom:var(--cf-space-3);">
+            <h1 style="margin:var(--cf-space-2) 0;font-size:clamp(1.8rem, 4vw, 2.6rem);">Prácticas y Actividades del Bloque 2</h1>
+          </header>
+
+          <section class="cf-panel" style="background:var(--cf-color-surface-muted);margin-bottom:var(--cf-space-4);">
+            <h2 style="margin:0 0 var(--cf-space-2);font-size:1.15rem;">${alternativas.length > 0 ? 'Alternativas sin robot físico' : 'Sin alternativas definidas'}</h2>
+            <p style="color:var(--cf-color-text-muted);margin:0 0 var(--cf-space-2);">${alternativas.length > 0 ? `${alternativas.length} alternativas disponibles` : ''}</p>
+            <ul style="margin:var(--cf-space-2) 0 0;list-style:none;padding-left:0;">
+              ${alternativas.map(a => `<li style="margin-bottom:var(--cf-space-2);"><strong>${a}</strong></li>`).join('')}
+            </ul>
+          </section>
+
+          <section class="cf-panel" style="margin-top:var(--cf-space-4);">
+            <h2 style="margin:0 0 var(--cf-space-2);font-size:1.15rem;">${practicas.length} prácticas y actividades</h2>
+            <div style="display:grid;gap:var(--cf-space-4);">
+              ${practicas.map((p, i) => `
+                <div class="cf-card" style="padding:var(--cf-space-4);">
+                  <div style="display:flex;align-items:center;gap:8px;margin-bottom:12px;">
+                    <span class="cf-chip cf-chip--neutral">#{i + 1}</span>
+                    <h3 style="margin:0;font-size:1.2rem;">${p.titulo}</h3>
+                  </div>
+                  <p style="color:var(--cf-color-text-muted);margin:0 0 var(--cf-space-2);">${p.objetivo}</p>
+                  <p style="color:var(--cf-color-text-muted);font-size:.9rem;margin:0;">⏱ ${p.duracion_min} min</p>
+                  <details style="margin:var(--cf-space-4) 0;">
+                    <summary>Pasos</summary>
+                    <p style="margin:0;font-size:.9rem;">${p.pasos}</p>
+                  </details>
+                  <details style="margin:var(--cf-space-4) 0;">
+                    <summary>Evidencia</summary>
+                    <p style="margin:0;font-size:.9rem;">${p.evidencia}</p>
+                  </details>
+                  <footer style="margin-top:var(--cf-space-4);font-size:.8rem;color:var(--cf-color-text-muted);">
+                    <strong>Fuente:</strong> ${p.fuente}
+                  </footer>
+                </div>
+              `).join('')}
+            </div>
+          </section>
+        </article>
+      `;
+    })();
+  </script>
+</body>
+</html>

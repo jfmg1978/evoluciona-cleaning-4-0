@@ -191,6 +191,10 @@
                     <h3 style="margin:0;font-size:1.05rem;">${esc(step.titulo || `Paso ${idx + 1}`)}</h3>
                   </div>
                   <p style="color:var(--cf-color-text-muted);margin:0 0 var(--cf-space-2);">${esc(step.objetivo || step.descripcion || 'Realizar la accion propuesta.')}</p>
+                  ${step.guion ? `<p style="margin:0 0 var(--cf-space-2);line-height:1.55;"><strong>Guion docente:</strong> ${esc(step.guion)}</p>` : ''}
+                  ${step.pregunta ? `<p style="margin:0 0 var(--cf-space-2);line-height:1.55;"><strong>Pregunta de interacción:</strong> ${esc(step.pregunta)}</p>` : ''}
+                  ${step.fuente ? `<p style="margin:0;font-size:.85rem;color:var(--cf-color-text-muted);"><strong>Fuente:</strong> ${esc(step.fuente)}</p>` : ''}
+                  ${step.requiere_validacion ? `<p class="cf-alert cf-alert--warning" style="margin:var(--cf-space-2) 0 0;"><strong>Requiere validación:</strong> ${esc(step.motivo || '')}</p>` : ''}
                   ${step.ejemplo ? `<pre class="cf-code-block" style="background:var(--cf-color-surface);padding:10px;border-radius:var(--cf-radius-sm);overflow-x:auto;"><code>${esc(step.ejemplo)}</code></pre>` : ''}
                   ${step.reto ? `<p style="margin:6px 0 0;font-size:.9rem;color:var(--cf-color-accent);"><strong>Mini-reto:</strong> ${esc(step.reto)}</p>` : ''}
                   ${comparativaHTML(step.comparativa)}

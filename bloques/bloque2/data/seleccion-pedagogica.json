@@ -13,7 +13,9 @@
   "siguiente_titulo": "Puesta en marcha supervisada de dispositivos básicos o simuladores",
   "anterior_unidad": "bloque1",
   "anterior_titulo": "Robótica auxiliar en limpieza: usos, límites y supervisión humana",
-  "recursos_seleccionados": [],
+  "recursos_seleccionados": [
+    "guia_rapida"
+  ],
   "recursos_curso": [],
   "recursos_detalle": [],
   "recorrido": {

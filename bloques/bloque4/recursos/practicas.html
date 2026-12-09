@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head><meta name="color-scheme" content="light">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AUPEX · Evoluciona Cleaning 4.0 · ECL-M07-TDI · Prácticas · Bloque 4</title>
+  <link rel="stylesheet" href="../../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="../bloque-theme.css">
+  <link rel="stylesheet" href="../../../assets/css/evoluciona-header.css">
+</head>
+<body class="block-page block-page--resources">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="../../../inicio.html" aria-label="Inicio del Bloque 4">
+      <img class="cf-brand__logo" src="../../../documentacion-original/Logo%20tandem.png" alt="Logo Tándem">
+    </a>
+    <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegacion del Bloque 4">
+      <a class="cf-nav__link" href="../../../inicio.html" id="navCursoInicio">← Inicio del curso</a>
+      <a class="cf-nav__link" href="../inicio.html">Inicio</a>
+      <a class="cf-nav__link" href="../index.html" id="navAula">Aula</a>
+      <a class="cf-nav__link" href="../alumno/index.html" id="navAlumno">Alumno</a>
+      <a class="cf-nav__link is-active" href="index.html" id="navRecursos" aria-current="page">Recursos</a>
+    </nav>
+  </header>
+
+  <main class="block-shell">
+    <section class="block-hero block-hero--compact">
+      <span class="cf-chip cf-chip--accent">Prácticas</span>
+      <h1>Prácticas y actividades del Bloque 4</h1>
+      <p>Actividades de supervisión y detección de incidencias con sus pasos, evidencias, fuentes y avisos de validación pendiente.</p>
+    </section>
+
+    <section id="practicasRoot" class="cf-panel" aria-live="polite">
+      <p>Cargando las prácticas del bloque.</p>
+    </section>
+
+    <nav class="cf-panel" aria-label="Enlaces de recursos">
+      <a class="cf-button cf-button--secondary" href="guia-docente.html">Guía docente</a>
+      <a class="cf-button cf-button--secondary" href="evaluacion/index.html">Evaluación</a>
+      <a class="cf-button cf-button--secondary" href="index.html">Volver a Recursos</a>
+      <a class="cf-button cf-button--secondary" href="../inicio.html">Volver al inicio del bloque</a>
+    </nav>
+  </main>
+
+  <script src="../data/bloque4.js"></script>
+  <script>
+    (() => {
+      const data = window.EDUSDK_BLOQUE || {};
+      const root = document.getElementById('practicasRoot');
+      if (!root) return;
+
+      function esc(value) {
+        return String(value ?? '').replace(/[&<>"']/g, char => ({
+          '&': '&amp;',
+          '<': '&lt;',
+          '>': '&gt;',
+          '"': '&quot;',
+          "'": '&#39;'
+        }[char]));
+      }
+
+      const practicas = Array.isArray(data.practicas) ? data.practicas : [];
+      const alternativas = Array.isArray(data.alternativas_sin_robot) ? data.alternativas_sin_robot : [];
+
+      function lista(valores) {
+        if (!Array.isArray(valores) || !valores.length) return '';
+        return '<ul>' + valores.map(valor => '<li>' + esc(valor) + '</li>').join('') + '</ul>';
+      }
+
+      function practicaHTML(practica) {
+        return `
+          <article class="cf-card" style="padding:var(--cf-space-3);margin-bottom:var(--cf-space-3);">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+              <span class="cf-chip cf-chip--accent">${esc(practica.duracion_min)} min</span>
+              <h2 style="margin:0;font-size:1.15rem;">${esc(practica.titulo)}</h2>
+            </div>
+            <p style="margin:0 0 var(--cf-space-2);"><strong>Objetivo:</strong> ${esc(practica.objetivo)}</p>
+            ${practica.materiales ? '<p style="margin:0 0 4px;"><strong>Materiales:</strong></p>' + lista(practica.materiales) : ''}
+            <p style="margin:var(--cf-space-2) 0 4px;"><strong>Pasos:</strong></p>
+            ${lista(practica.pasos)}
+            <p style="margin:var(--cf-space-2) 0 4px;"><strong>Evidencia:</strong> ${esc(practica.evidencia)}</p>
+            <p style="margin:0 0 var(--cf-space-2);font-size:.88rem;color:var(--cf-color-text-muted);"><span class="cf-chip cf-chip--neutral">Fuente: ${esc(practica.fuente)}</span></p>
+            ${practica.requiere_validacion ? '<aside class="cf-alert cf-alert--warning" role="note"><p class="cf-alert__body"><strong>Requiere validación:</strong> ' + esc(practica.motivo || '') + '</p></aside>' : ''}
+          </article>
+        `;
+      }
+
+      function alternativaHTML(alternativa) {
+        return `
+          <article class="cf-card" style="padding:var(--cf-space-3);margin-bottom:var(--cf-space-3);">
+            <h2 style="margin:0 0 6px;font-size:1.05rem;">${esc(alternativa.titulo)}</h2>
+            <p style="margin:0 0 var(--cf-space-2);">${esc(alternativa.descripcion)}</p>
+            ${alternativa.pasos ? '<p style="margin:0 0 4px;"><strong>Pasos:</strong></p>' + lista(alternativa.pasos) : ''}
+            <p style="margin:0 0 var(--cf-space-2);font-size:.88rem;color:var(--cf-color-text-muted);"><span class="cf-chip cf-chip--neutral">Fuente: ${esc(alternativa.fuente)}</span></p>
+            ${alternativa.requiere_validacion ? '<aside class="cf-alert cf-alert--warning" role="note"><p class="cf-alert__body"><strong>Requiere validación:</strong> ' + esc(alternativa.motivo || '') + '</p></aside>' : ''}
+          </article>
+        `;
+      }
+
+      root.innerHTML = `
+        <h2 style="margin:0 0 var(--cf-space-2);font-size:1.3rem;">Actividades secuenciadas</h2>
+        <p style="color:var(--cf-color-text-muted);margin:0 0 var(--cf-space-3);">Las seis actividades de la ingeniería del bloque. Las prácticas con equipos, manuales, seguridad o permisos se presentan como pendientes de validación, no como instrucciones autorizadas.</p>
+        ${practicas.length ? practicas.map(practicaHTML).join('') : '<p>No constan prácticas en los datos del bloque.</p>'}
+        <h2 style="margin:var(--cf-space-4) 0 var(--cf-space-2);font-size:1.3rem;">Alternativas sin robot físico</h2>
+        <p style="color:var(--cf-color-text-muted);margin:0 0 var(--cf-space-3);">Recursos de simulación y materiales previstos en la ingeniería para aulas sin robot industrial.</p>
+        ${alternativas.length ? alternativas.map(alternativaHTML).join('') : '<p>No constan alternativas en los datos del bloque.</p>'}
+      `;
+    })();
+  </script>
+</body>
+</html>

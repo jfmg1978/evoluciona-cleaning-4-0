@@ -37,9 +37,12 @@
       
       
       <article class="resource-card cf-card" id="resCardDatos"><h2>Datos del bloque</h2><p>JSON interno consumido por las vistas del bloque.</p></article>
+      <a class="resource-card cf-card cf-card--interactive" href="guia-docente/index.html"><h2>Guía Docente</h2><p>Guía metodológica con la secuencia de simulación de registros, claves de acceso y pautas de evaluación.</p></a>
+<a class="resource-card cf-card cf-card--interactive" href="practicas/index.html"><h2>Prácticas</h2><p>Fichas de las 5 actividades del bloque con objetivos y entregas.</p></a>
+      <a class="resource-card cf-card cf-card--interactive" href="evaluacion/index.html"><h2>Evaluación</h2><p>Rúbrica y criterios de evaluación del bloque.</p></a>
     </section>
-  </main>
-  <script src="../data/bloque7.js"></script>
+</main>
+<script src="../data/bloque7.js"></script>
   <script>
     (() => {
       const data = window.EDUSDK_BLOQUE || {};
@@ -48,13 +51,9 @@
 
       const recursos = new Set(data.recursos_seleccionados || []);
       const recursosCurso = new Set(data.recursos_curso || []);
-      const hasProfesor = recursos.has('profesor') || recursosCurso.has('profesor') || recursosCurso.has('profesor_plus');
-      const hasMapa = recursos.has('mapa_mental') || recursosCurso.has('mapa_mental');
 
       const navAula = document.getElementById('navAula');
-      const navProfesor = document.getElementById('navProfesor');
       if (perfil === 'PATHWAY_PRACTICO' && navAula) navAula.textContent = 'Experiencia';
-      if (navProfesor && !hasProfesor) navProfesor.remove();
 
       const grid = document.getElementById('resourceGrid');
       if (!grid) return;
@@ -72,12 +71,7 @@
       const cards = [];
       cards.push('<a class="resource-card cf-card cf-card--interactive" href="../alumno/index.html"><h2>Alumno</h2><p>' + (perfil === 'PATHWAY_PRACTICO' ? 'Ficha de experiencia practica y seguimiento.' : 'Ficha y contenidos de estudio.') + '</p></a>');
 
-      if (hasProfesor) {
-        cards.push('<a class="resource-card cf-card cf-card--interactive" href="../profesor/index.html"><h2>Profesor</h2><p>Guion docente y apoyos de facilitacion.</p></a>');
-      }
-      if (hasMapa) {
-        cards.push('<a class="resource-card cf-card cf-card--interactive" href="mapas/index.html"><h2>Mapa mental</h2><p>Visor canonico EduSDK generado desde la fuente pedagogica.</p></a>');
-      }
+
       if (recursos.has('guia_rapida')) {
         cards.push('<article class="resource-card cf-card"><h2>Guia rapida</h2><p>Chuleta y referencia rapida de apoyo para la practica.</p></article>');
       }

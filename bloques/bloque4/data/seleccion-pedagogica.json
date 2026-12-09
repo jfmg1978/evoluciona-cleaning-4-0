@@ -5,60 +5,67 @@
   ],
   "unidad_id": "bloque4",
   "titulo": "Supervisión de funcionamiento y detección de incidencias",
-  "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-  "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+  "resultado_observable": "Supervisa el servicio autónomo de un robot auxiliar de limpieza interpretando avisos y alertas, diagnosticando paradas o rendimientos deficientes, aplicando medidas correctoras de primer nivel autorizadas y escalando los fallos técnicos complejos al servicio de mantenimiento (Ingeniería Bloque 4 §1 y §2).",
+  "comprobacion": "Resuelve los casos prácticos de las Actividades 2 a 5 y cumplimenta el parte de incidencia con hora, modelo de equipo, código de error de pantalla, descripción de la verificación realizada, acción correctora aplicada y estado final (subsanado o derivado a servicio técnico) (Ingeniería Bloque 4 §5 y §8).",
   "es_cierre": false,
   "es_ampliacion": false,
   "siguiente_unidad": "bloque5",
   "siguiente_titulo": "Seguridad en el uso de dispositivos eléctricos y electrónicos",
   "anterior_unidad": "bloque3",
   "anterior_titulo": "Puesta en marcha supervisada de dispositivos básicos o simuladores",
-  "recursos_seleccionados": [],
+  "recursos_seleccionados": [
+    "presentacion"
+  ],
   "recursos_curso": [],
-  "recursos_detalle": [],
+  "recursos_detalle": [
+    {
+      "tipo": "presentacion",
+      "ruta": "index.html"
+    }
+  ],
   "recorrido": {
     "principal": [
       {
         "id": "bloque1",
         "titulo": "Robótica auxiliar en limpieza: usos, límites y supervisión humana",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "Explica criterios para analizar robótica auxiliar en limpieza, distingue capacidades documentadas de incertidumbres y justifica una recomendación acotada o la necesidad de consultar fuentes y a la persona responsable.",
+        "comprobacion": "Participa en el taller monográfico, revisa la presentación y las 20 flashcards, y completa el test formativo del bloque con sus explicaciones."
       },
       {
         "id": "bloque2",
         "titulo": "Identificación de componentes: sensores, actuadores, batería, carga, ruedas, depósitos, avisos y mantenimiento básico",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "Identifica y describe los componentes físicos de un robot auxiliar de limpieza: sensores, actuadores, batería, carga, ruedas, depósitos y realiza mantenimiento de primer nivel.",
+        "comprobacion": "Participa en el taller monográfico, revisa la presentación y las 20 flashcards, y completa el test formativo del bloque con sus explicaciones."
       },
       {
         "id": "bloque3",
         "titulo": "Puesta en marcha supervisada de dispositivos básicos o simuladores",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "Ejecuta la secuencia completa de puesta en marcha supervisada de un robot auxiliar de limpieza aplicando verificaciones pre-servicio, selección de rutas, delimitación de zonas y control de seguridad según manual de fabricante y normas de prevención de riesgos laborales.",
+        "comprobacion": "Ficha de cotejo pre-servicio cumplimentada + Registro de ruta simulada + Práctica de reacción en tiempo de parada + Informe de decisión de arranque"
       },
       {
         "id": "bloque4",
         "titulo": "Supervisión de funcionamiento y detección de incidencias",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "Supervisa el servicio autónomo de un robot auxiliar de limpieza interpretando avisos y alertas, diagnosticando paradas o rendimientos deficientes, aplicando medidas correctoras de primer nivel autorizadas y escalando los fallos técnicos complejos al servicio de mantenimiento (Ingeniería Bloque 4 §1 y §2).",
+        "comprobacion": "Resuelve los casos prácticos de las Actividades 2 a 5 y cumplimenta el parte de incidencia con hora, modelo de equipo, código de error de pantalla, descripción de la verificación realizada, acción correctora aplicada y estado final (subsanado o derivado a servicio técnico) (Ingeniería Bloque 4 §5 y §8)."
       },
       {
         "id": "bloque5",
         "titulo": "Seguridad en el uso de dispositivos eléctricos y electrónicos",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "Aplica normas de seguridad eléctrica y uso adecuado de dispositivos electrónicos en contextos de limpieza robotizada, identificando riesgos y dispositivos de protección.",
+        "comprobacion": "Participa en el taller monográfico, revisa la presentación y las 20 flashcards, y completa el test formativo del bloque con sus explicaciones."
       },
       {
         "id": "bloque6",
         "titulo": "Comparación entre limpieza manual, mecanizada y apoyada por tecnología",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "Compara métodos de limpieza (manual, mecanizada, robotizada) diferenciando datos observados de beneficios atribuidos y respetando fuentes documentadas.",
+        "comprobacion": "Participa en el taller monográfico, revisa la presentación y las 20 flashcards, y completa el test formativo del bloque con sus explicaciones."
       },
       {
         "id": "bloque7",
         "titulo": "Registro digital de pruebas, incidencias y resultados",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "Registra digitalmente las pruebas, incidencias y resultados de las operaciones de puesta en marcha supervisada, cumpliendo criterios de trazabilidad y documentación.",
+        "comprobacion": "Participa en el taller monográfico, revisa la presentación y las 20 flashcards, y completa el test formativo del bloque con sus explicaciones."
       }
     ],
     "cierre": "bloque7",
@@ -66,11 +73,11 @@
   },
   "resolucion": {
     "generados": [
-      "bloque base (inicio, aula, alumno, recursos, datos)"
+      "bloque base (inicio, aula, alumno, recursos, datos)",
+      "practicas (Actividades 0-5 y alternativas sin robot)"
     ],
     "pendientes": [],
     "no_aplica": [
-      "presentacion",
       "profesor",
       "profesor_plus",
       "copiloto_profesor",
@@ -78,7 +85,6 @@
       "test",
       "mini_test",
       "casos",
-      "practicas",
       "guia_rapida",
       "prompts",
       "mapa_mental",

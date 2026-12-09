@@ -1,0 +1,19 @@
+/* Estilos específicos de la rúbrica de evaluación del Bloque 5 */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: var(--cf-space-3);
+}
+th, td {
+  border: var(--cf-border-width) solid var(--cf-color-border);
+  padding: var(--cf-space-2);
+  text-align: left;
+  vertical-align: top;
+}
+th {
+  background-color: var(--cf-color-surface);
+  font-weight: var(--cf-font-weight-bold);
+}
+tr:nth-child(even) {
+  background-color: var(--cf-color-surface-muted);
+}

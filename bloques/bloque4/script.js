@@ -177,7 +177,7 @@
 
           <section class="cf-panel" style="background:var(--cf-color-surface-muted);">
             <h2 style="margin:0 0 var(--cf-space-2);font-size:1.15rem;">Que voy a conseguir</h2>
-            <p style="margin:0 0 var(--cf-space-2);font-weight:600;">${esc(observable || 'Completar la practica y generar el resultado observable esperado.')}</p>
+            <p style="margin:0 0 var(--cf-space-2);font-weight:600;">${esc(observable || 'Resultado observable del bloque.')}</p>
             ${comprobacion ? `<p style="color:var(--cf-color-text-muted);margin:0;font-size:.92rem;"><strong>Comprobacion de exito:</strong> ${esc(comprobacion)}</p>` : ''}
           </section>
 
@@ -191,6 +191,10 @@
                     <h3 style="margin:0;font-size:1.05rem;">${esc(step.titulo || `Paso ${idx + 1}`)}</h3>
                   </div>
                   <p style="color:var(--cf-color-text-muted);margin:0 0 var(--cf-space-2);">${esc(step.objetivo || step.descripcion || 'Realizar la accion propuesta.')}</p>
+                  ${step.guion ? `<p style="margin:0 0 var(--cf-space-2);line-height:1.6;">${esc(step.guion)}</p>` : ''}
+                  ${step.pregunta ? `<p style="margin:0 0 var(--cf-space-2);"><strong>Pregunta:</strong> ${esc(step.pregunta)}</p>` : ''}
+                  ${step.fuente ? `<p style="margin:0 0 var(--cf-space-2);font-size:.86rem;color:var(--cf-color-text-muted);"><span class="cf-chip cf-chip--neutral">Fuente: ${esc(step.fuente)}</span></p>` : ''}
+                  ${step.requiere_validacion ? `<aside class="cf-alert cf-alert--warning" role="note"><p class="cf-alert__body"><strong>Requiere validación:</strong> ${esc(step.motivo || '')}</p></aside>` : ''}
                   ${step.ejemplo ? `<pre class="cf-code-block" style="background:var(--cf-color-surface);padding:10px;border-radius:var(--cf-radius-sm);overflow-x:auto;"><code>${esc(step.ejemplo)}</code></pre>` : ''}
                   ${step.reto ? `<p style="margin:6px 0 0;font-size:.9rem;color:var(--cf-color-accent);"><strong>Mini-reto:</strong> ${esc(step.reto)}</p>` : ''}
                   ${comparativaHTML(step.comparativa)}
@@ -198,6 +202,15 @@
                   ${evidenciasHTML(step.evidencias)}
                 </div>
               `).join('')}
+            </div>
+          </section>
+
+          <section class="cf-panel" aria-label="Continuar el recorrido">
+            <h2 style="margin:0 0 var(--cf-space-2);font-size:1.15rem;">Del contenido a la práctica y a la evaluación</h2>
+            <p style="color:var(--cf-color-text-muted);margin:0 0 var(--cf-space-3);">Revisa las actividades con sus pasos y evidencias y consulta después la rúbrica y los instrumentos de evaluación del bloque.</p>
+            <div style="display:flex;gap:var(--cf-space-2);flex-wrap:wrap;">
+              <a class="cf-button cf-button--primary" href="recursos/practicas.html">Ir a las prácticas</a>
+              <a class="cf-button cf-button--secondary" href="recursos/evaluacion/index.html">Ver la evaluación</a>
             </div>
           </section>
 
@@ -261,7 +274,7 @@
   // Legacy & CERTIFICACION slide player
   const slides = Array.isArray(data.slides) && data.slides.length
     ? data.slides
-    : [{ titulo: data.bloque || 'Supervisión de funcionamiento y detección de incidencias', objetivo: 'Contenido pendiente de generar.' }];
+    : [{ titulo: data.bloque || 'Supervisión de funcionamiento y detección de incidencias', objetivo: 'Contenido del bloque.' }];
 
   let index = 0;
 

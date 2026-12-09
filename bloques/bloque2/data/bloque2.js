@@ -10,7 +10,9 @@ window.EDUSDK_BLOQUE = {
   },
   "duracion": "420 min (7,0 horas lectivas) en dos sesiones contiguas de 0,5 y 6,5 horas: 390 min de trabajo efectivo y dos descansos pedagógicos de 15 min, cuya inclusión en el cómputo está pendiente de confirmación (Ingeniería Bloque 2 §4 y §9.1).",
   "perfil_pedagogico": "PATHWAY_PRACTICO",
-  "recursos_seleccionados": [],
+  "recursos_seleccionados": [
+    "guia_rapida"
+  ],
   "recursos_curso": [],
   "pathway": {
     "perfil_pedagogico": "PATHWAY_PRACTICO",
@@ -27,7 +29,9 @@ window.EDUSDK_BLOQUE = {
     "siguiente_titulo": "Puesta en marcha supervisada de dispositivos básicos o simuladores",
     "anterior_unidad": "bloque1",
     "anterior_titulo": "Robótica auxiliar en limpieza: usos, límites y supervisión humana",
-    "recursos_seleccionados": [],
+    "recursos_seleccionados": [
+      "guia_rapida"
+    ],
     "recursos_curso": [],
     "recursos_detalle": [],
     "recorrido": {
@@ -123,7 +127,7 @@ window.EDUSDK_BLOQUE = {
       "id": 5,
       "titulo": "Actuadores y Tracción: Los músculos y extremidades",
       "tipo": "Concepto",
-      "objetivo": "Identificar los actuadores mecánicos (motores de ruedas, cepillos, turbinas) y relacionarlos con el método de limpieza seco o húmedo.",
+      "objetivo": "Identificar los actuadores mecánicos (motores de ruedas, cepillos, turbinas) y relacionarlos con el método de limpieza seca o húmedo.",
       "guion": "Muestra los diferentes tipos de ruedas y cepillos. Pide al alumnado describir qué componente realiza cada función de limpieza (aspiración, frotado, desplazamiento) y si corresponde a limpieza seca o húmeda.",
       "pregunta": "¿Qué componente succiona el agua sucia del suelo en un sistema de fregado húmedo y cómo funciona?",
       "fuente": "Ingeniería Bloque 2 §2.2"
@@ -172,6 +176,103 @@ window.EDUSDK_BLOQUE = {
   "mapa_mental_fuente": "recursos/mapa-mental.md",
   "resultado_observable": "Identifica, localiza y describe la función de los subsistemas externos e interactivos de un robot auxiliar de limpieza (sensores, actuadores, baterías, tracción, depósitos e interfaces de comunicación), aplicando exclusivamente tareas de mantenimiento preventivo de primer nivel sin manipulación interna de componentes.",
   "comprobacion": "Participa en el rally diagnóstico, las actividades de localización de sensores y actuadores, la verificación de seguridad eléctrica, el manejo de depósitos e interfaz, y la práctica de mantenimiento básico, cumplimentando las fichas de cotejo y la rúbrica de evaluación.",
+  "practicas": [
+    {
+      "titulo": "Actividad 0: Rally Diagnóstico",
+      "duracion_min": 30,
+      "objetivo": "Evaluar los conocimientos previos del alumnado identificando piezas físicas reales o imágenes despiezadas de equipos de limpieza",
+      "pasos": "1. Recibir un juego de tarjetas con imágenes de componentes. 2. Ubicarlas sobre la silueta de un robot sobre papel continuo. 3. Marcar una opción para cada palabra; comenta qué te genera dudas. 4. Comparte una pregunta que necesitarías resolver con una fuente aprobada.",
+      "evidencia": "Ficha de registro diagnóstico inicial",
+      "fuente": "Ingeniería Bloque 2 §4 (Actividad 0)",
+      "requiere_validacion": false
+    },
+    {
+      "titulo": "Actividad 1: Mapeo interactivo — Los sentidos del robot: Sensores y Actuadores",
+      "duracion_min": 90,
+      "objetivo": "Reconocer físicamente los sensores y actuadores en equipos reales (KIRA B 50 / Roomba) o mediante el simulador 3D Webots",
+      "pasos": "1. Localizar las ventanas del escáner LiDAR, los sensores de desnivel y el parachoques. 2. Simular en Webots la respuesta del robot al tapar un sensor o colocar un obstáculo transparente. 3. Identificar los 5 tipos de sensores principales y su función operativa.",
+      "evidencia": "Hoja de cotejo de localización de sensores y respuesta motora",
+      "fuente": "Ingeniería Bloque 2 §2.1 y §4 (Actividad 1)",
+      "requiere_validacion": false
+    },
+    {
+      "titulo": "Actividad 2: Sistema energético — Protocolo de carga y tracción segura",
+      "duracion_min": 90,
+      "objetivo": "Aplicar las normas de seguridad eléctrica (NTP 617 / RD 1215/1997) en el manejo de baterías y verificar el estado de las ruedas",
+      "pasos": "1. Inspeccionar visualmente el cable de alimentación en busca de cortes, grietas o deformaciones (cumplimiento RD 1215/1997). 2. Limpiar los contactos de carga metálicos del robot y de la base utilizando un paño seco. 3. Conectar el cargador a la toma de corriente garantizando que la zona esté ventilada y libre de agua en el suelo (NTP 617). 4. Verificar en la pantalla o en el aro LED que el símbolo de batería en carga seactivate correctamente.",
+      "evidencia": "Registro de verificación de seguridad eléctrica y tracción",
+      "fuente": "Ingeniería Bloque 2 §2.3",
+      "requiere_validacion": true,
+      "motivo": "Seguridad eléctrica según NTP 617 y límites de intervención según RD 1215/1997"
+    },
+    {
+      "titulo": "Actividad 3: Sistema hidráulico e interfaz — Depósitos, fluidos y paneles de control",
+      "duracion_min": 75,
+      "objetivo": "Identificar el circuito de agua limpia/suja, la dosificación de detergente y la lectura de avisos en la pantalla táctil o indicadores LED",
+      "pasos": "1. Extraer e inspeccionar los depósitos de recuperación y suciedad gruesa. 2. Reconocer el significado de las alertas luminosas (Luz roja = parada de emergencia; Alerta en pantalla = depósito lleno). 3. Identificar cada depósito y su capacidad (55 L, 2 L, 5 L). 4. Consultar la guía de símbolos Kärcher/iRobot.",
+      "evidencia": "Cuestionario práctico de interpretación de señales y manejo de depósitos",
+      "fuente": "Ingeniería Bloque 2 §2.4",
+      "requiere_validacion": true,
+      "motivo": "Manejo de fluidos y depósitos según manual del equipo y procedimientos de taller"
+    },
+    {
+      "titulo": "Actividad 4: Práctica de conservación — Mantenimiento básico de primer nivel",
+      "duracion_min": 60,
+      "objetivo": "Ejecutar con precisión las tareas de mantenimiento rutinario autorizadas para el personal operario sin abrir la carcasa del equipo",
+      "pasos": "1. Desmontar y lavar el filtro de agua limpia. 2. Limpiar las ventanas de los sensores con paño de microfibra. 3. Desmontar los cilindros de cepillos o faldones rascadores desgastados. 4. Aplicar lista de comprobación según el modelo de equipo.",
+      "evidencia": "Lista de comprobación de mantenimiento de primer nivel cumplimentada",
+      "fuente": "Ingeniería Bloque 2 §2.6",
+      "requiere_validacion": true,
+      "motivo": "Límites de intervención del personal operatorio según RD 1215/1997 y manuales Kärcher/iRobot"
+    },
+    {
+      "titulo": "Actividad 5: Caso práctico integrador — Inspección técnica pre-servicio",
+      "duracion_min": 45,
+      "objetivo": "Validar la competencia global del alumnado en la identificación de componentes y preparación del equipo antes de salir a servicio",
+      "pasos": "1. Resolver un supuesto práctico donde se entrega un robot con 3 anomalías simuladas (sensor sucio, depósito de agua sucia mal encajado y labio de secado invertido). 2. Identificarlas y corregirlas usando la rúbrica. 3. Entregar la ficha de resolución de inspección pre-servicio y la evaluación con rúbrica.",
+      "evidencia": "Ficha de resolución de inspección pre-servicio + Evaluación con rúbrica",
+      "fuente": "Ingeniería Bloque 2 §4 (Actividad 5)",
+      "requiere_validacion": true,
+      "motivo": "Manejo de anomalías simuladas y procedimientos de inspección pre-servicio"
+    },
+    {
+      "titulo": "Práctica 1: Mapeo de Sensores y Actuadores",
+      "duracion_min": 90,
+      "objetivo": "Reconocer físicamente los sensores y actuadores en equipos reales (KIRA B 50 / Roomba) o mediante el simulador 3D Webots",
+      "pasos": "1. Identificar visualmente la ubicación de los escáneres láser frontales/traseros y las ventanas de infrarrojos. 2. Comprobar el estado de limpieza de los cristales protectores de los sensores. 3. Inspeccionar el juego mecánico del parachoques frontal presionándolo suavemente con la mano. 4. Girar manualmente las ruedas motrices (con el equipo apagado y freno desbloqueado) para verificar que no existan hilos ni plásticos enredados en el eje.",
+      "evidencia": "Ficha de trabajo 2.1 cumplimentada",
+      "fuente": "Ingeniería Bloque 2 §4 (Actividad 1) y sección 5.2",
+      "requiere_validacion": false
+    },
+    {
+      "titulo": "Práctica 2: Protocolo de Carga Segura y Verificación de Tracción",
+      "duracion_min": 90,
+      "objetivo": "Aplicar las normas de seguridad eléctrica en el manejo de baterías y verificar el estado de las ruedas motrices",
+      "pasos": "1. Inspeccionar visualmente el cable de alimentación en busca de cortes, grietas o deformaciones (cumplimiento RD 1215/1997). 2. Limpiar los contactos de carga metálicos del robot y de la base utilizando un paño seco (nunca húmedo ni con limpia-metales). 3. Conectar el cargador a la toma de corriente garantizando que la zona esté ventilada y libre de agua en el suelo (NTP 617). 4. Verificar en la pantalla o en el aro LED que el símbolo de batería en carga se active correctamente.",
+      "evidencia": "Registro de verificación de seguridad eléctrica y tracción",
+      "fuente": "Ingeniería Bloque 2 §2.3 y sección 5.2",
+      "requiere_validacion": true,
+      "motivo": "Seguridad eléctrica según NTP 617 y RD 1215/1997; verificación de aislamiento de cables y contactos"
+    },
+    {
+      "titulo": "Práctica 3: Mantenimiento de Primer Nivel de Depósitos y Consumibles",
+      "duracion_min": 60,
+      "objetivo": "Ejecutar con precisión las tareas de mantenimiento rutinario autorizadas para el personal operario sin abrir la carcasa del equipo",
+      "pasos": "1. Retirar el filtro de partículas de suciedad gruesa del depósito de agua sucia y enjuagarlo bajo el grifo. 2. Desmontar el tamiz protector de la turbina de aspiración girándolo en sentido antihorario (Manual KIRA B 50). 3. Pulsar la tecla de desbloqueo del cabezal de cepillos, extraer el cilindro desgastado y colocar uno nuevo centrando el conector. 4. Aflojar los tornillos de mariposa del labio de aspiración, extraer la tira de goma, girarla para aprovechar el borde no desgastado y volver a fijarla.",
+      "evidencia": "Lista de comprobación de mantenimiento de primer nivel cumplimentada",
+      "fuente": "Ingeniería Bloque 2 §2.6 y sección 5.2",
+      "requiere_validacion": true,
+      "motivo": "Límites de intervención del personal operatorio según RD 1215/1997; operaciones de mantenimiento de primer nivel autorizadas"
+    }
+  ],
+  "alternativas_sin_robot": [
+    "Simulador 3D Abierto Webots (webots.cloud)",
+    "iRobot Create® 3 Simulator",
+    "Láminas Técnicas de Despiece Infográfico",
+    "Manuales Interactivos con Animaciones"
+  ],
+  "resultado_observable": "Identifica, localiza y describe la función de los subsistemas externos e interactivos de un robot auxiliar de limpieza (sensores, actuadores, baterías, tracción, depósitos e interfaces de comunicación), aplicando exclusivamente tareas de mantenimiento preventivo de primer nivel sin manipulación interna de componentes.",
+  "comprobacion": "Participa en el rally diagnóstico, las actividades de localización de sensores y actuadores, la verificación de seguridad eléctrica, el manejo de depósitos e interfaz, y la práctica de mantenimiento básico, cumplimentando las fichas de cotejo y la rúbrica de evaluación.",
   "resultados_aprendizaje": [
     {
       "codigo": "RA2.1",
@@ -202,7 +303,7 @@ window.EDUSDK_BLOQUE = {
     },
     {
       "decision": "Disponibilidad de equipamiento físico en taller",
-      "texto": "Validar si el centro dispone de al menos un robot profesional (fregadora tipo Kärcher) o robot doméstico operativo para las prácticas de mantenimiento de primer nivel, o si se aplicará el modelo 100% basado en simuladores 3D (Webots) e infografías despiezadas.",
+      "texto": "Validar si el centro dispone de al menos un robot profesional (fregadora tipo Kärcher) o robot doméstico operativo para las prácticas de mantenimiento de primer nivel, o si se aplicará el modelo 100% basado en simuladores 3D (Webots) infografías despiezadas.",
       "fuente": "Ingeniería Bloque 2 §9.2"
     },
     {
@@ -210,5 +311,52 @@ window.EDUSDK_BLOQUE = {
       "texto": "Confirmar el acceso a internet en las aulas de informática para el uso fluido de la plataforma Webots Cloud e iRobot Create 3 Simulator.",
       "fuente": "Ingeniería Bloque 2 §9.3"
     }
-  ]
+  ],
+  "rubrica": [
+    {
+      "criterio": "1. Identificación de Sensores y Actuadores",
+      "niveles": [
+        "Confunde los tipos de sensores o desconoce la función de los motores y cepillos.",
+        "Identifica sensores básicos (parachoques), pero le cuesta ubicar el LiDAR o explicar los actuadores.",
+        "Localiza y explica correctamente todos los sensores y actuadores en equipos reales o simuladores.",
+        "Justifica con precisión la respuesta del robot ante la obstrucción o fallo de cada sensor y actuador."
+      ],
+      "fuente": "Ingeniería Bloque 2 §7"
+    },
+    {
+      "criterio": "2. Carga y Seguridad Eléctrica",
+      "niveles": [
+        "Manipula cables de forma insegura o desconoce los riesgos de la estación de carga.",
+        "Realiza la conexión de carga pero olvida verificar previamente el estado del cable o contactos.",
+        "Ejecuta la secuencia de recarga de forma 100% segura siguiendo las normas del INSST y del manual.",
+        "Muestra autonomía completa en la verificación de seguridad eléctrica y resuelve dudas de sus compañeros/as."
+      ],
+      "fuente": "Ingeniería Bloque 2 §7"
+    },
+    {
+      "criterio": "3. Manejo de Depósitos e Interfaz",
+      "niveles": [
+        "Confunde los depósitos de agua limpia y sucia o desconoce el significado de los avisos LED.",
+        "Extrae los depósitos correctamente pero requiere ayuda para interpretar las alertas de la pantalla.",
+        "Extrae, vacía e interpreta las señales ópticas/acústicas y avisos de la pantalla según el manual.",
+        "Identifica anomalías en el flujo de fluidos a partir de los avisos del panel con rapidez y precisión."
+      ],
+      "fuente": "Ingeniería Bloque 2 §7"
+    },
+    {
+      "criterio": "4. Mantenimiento Básico de 1º Nivel",
+      "niveles": [
+        "Intenta reparaciones no permitidas o realiza la limpieza con materiales abrasivos.",
+        "Ejecuta el mantenimiento básico pero olvida consultar el checklist del fabricante.",
+        "Limpia sensores, filtros y sustituye cepillos/labios desgastados aplicando la lista de cotejo.",
+        "Ejecuta el mantenimiento de primer nivel con acabado profesional, fundamentando cada paso en el manual."
+      ],
+      "fuente": "Ingeniería Bloque 2 §7"
+    }
+  ],
+  "instrumentos": {
+    "tipo": "Matriz de rúbrica de 4 niveles",
+    "descripcion": "Plantilla Excel/AppSheet con la matriz de rúbrica de 4 niveles para la calificación en tiempo real por parte del equipo formador.",
+    "fuente": "Ingeniería Bloque 2 §8"
+  }
 };

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head><meta name="color-scheme" content="light">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Guía Docente · Bloque 3 · Puesta en marcha supervisada</title>
+  <link rel="stylesheet" href="../../../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="../../bloque-theme.css">
+  <link rel="stylesheet" href="../../../../assets/css/evoluciona-header.css"></head>
+<body class="block-page block-page--resources">
+<header class="cf-topbar cf-topbar--course block-topbar">
+  <a class="cf-brand" href="../../inicio.html" aria-label="Inicio del Bloque 3">
+    <img class="cf-brand__logo" src="../../../../documentacion-original/Logo tandem.png" alt="Logo Tándem">
+  </a>
+  <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegacion del Bloque 3">
+    <a class="cf-nav__link" href="../../inicio.html" id="navCursoInicio">← Inicio del curso</a>
+    <a class="cf-nav__link" href="../../inicio.html">Inicio</a>
+    <a class="cf-nav__link" href="../../index.html" id="navAula">Aula</a>
+    <a class="cf-nav__link" href="../../alumno/index.html" id="navAlumno">Alumno</a>
+    <a class="cf-nav__link is-active" href="../index.html" id="navRecursos" aria-current="page">Recursos</a>
+  </nav>
+</header>
+
+<main class="block-shell">
+  <section class="block-hero block-hero--compact">
+    <span class="cf-chip cf-chip--accent">Guía Docente</span>
+    <h1>Guía Didáctica para el Bloque 3</h1>
+    <p>Puesta en marcha supervisada de dispositivos básicos o simuladores</p>
+  </section>
+
+  <section class="cf-panel" style="margin-top:var(--cf-space-4);">
+    <h2>Secuencia Didáctica y Temporalización</h2>
+    <p>El Bloque 3 asigna 7,0 horas lectivas (420 minutos) distribuidas en seis actividades presenciales con dos descansos pedagógicos de 15 minutos.</p>
+
+    <table style="width:100%; border-collapse:collapse; margin-top:var(--cf-space-2);">
+      <thead>
+        <tr style="background:var(--cf-color-surface-muted);">
+          <th style="padding:var(--cf-space-2); text-align:left;">Actividad</th>
+          <th style="padding:var(--cf-space-2); text-align:left;">Duración</th>
+          <th style="padding:var(--cf-space-2); text-align:left;">Objetivo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding:var(--cf-space-2);">Actividad 0: Diagnóstico Inicial — "El Semáforo de Arranque Seguro"</td>
+          <td style="padding:var(--cf-space-2);">30 min</td>
+          <td style="padding:var(--cf-space-2);">Reconocer las fases obligatorias de preparación previa al arranque</td>
+        </tr>
+        <tr>
+          <td style="padding:var(--cf-space-2);">Actividad 1: Inspección Pre-Servicio y Arranque Según Fabricante</td>
+          <td style="padding:var(--cf-space-2);">60 min</td>
+          <td style="padding:var(--cf-space-2);">Ejecutar el checklist pre-servicio y la secuencia de encendido segura</td>
+        </tr>
+        <tr>
+          <td style="padding:var(--cf-space-2);">Actividad 2: Delimitación de Zonas y Paredes Virtuales</td>
+          <td style="padding:var(--cf-space-2);">75 min</td>
+          <td style="padding:var(--cf-space-2);">Configurar barreras físicas y virtuales para aislar puntos de riesgo</td>
+        </tr>
+        <tr>
+          <td style="padding:var(--cf-space-2);">Actividad 3: Puesta en Marcha en Simulador 3D Webots</td>
+          <td style="padding:var(--cf-space-2);">60 min</td>
+          <td style="padding:var(--cf-space-2);">Practicar navegación y evasión de obstáculos en simulador 3D libre</td>
+        </tr>
+        <tr>
+          <td style="padding:var(--cf-space-2);">Actividad 4: Control de Seguridad: Pausa, Reanudación y E-Stop</td>
+          <td style="padding:var(--cf-space-2);">60 min</td>
+          <td style="padding:var(--cf-space-2);">Adquirir el reflejo de parada de emergencia inmediata y reanudación segura</td>
+        </tr>
+        <tr>
+          <td style="padding:var(--cf-space-2);">Actividad 5: Caso Práctico Integrador — "Puesta en Marcha en la Terminal 2 del Aeropuerto"</td>
+          <td style="padding:var(--cf-space-2);">75 min</td>
+          <td style="padding:var(--cf-space-2);">Planificar la puesta en marcha supervisada en un supuesto operativo</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="cf-panel" style="margin-top:var(--cf-space-4);">
+    <h2>Errores Habituales del Alumnado y Estrategias de Corrección</h2>
+    <p>Los siguientes errores son más frecuentes y sus estrategias de corrección, según la ingeniería didáctica del Bloque 3:</p>
+
+    <dl style="margin:0; line-height:1.6;">
+      <dt style="font-weight:600; margin-top:var(--cf-space-3);">1. Pulsar el botón de arranque sin realizar la checklist previa.</dt>
+      <dd style="margin:var(--cf-space-1) 0;">Desconocimiento de la importancia de la suciedad en sensores ópticos. El robot se detiene por falsa alarma. <strong>Estrategia:</strong> Exigir la firma de la hoja de cotejo pre-servicio antes de dar la clave de encendido.</dd>
+
+      <dt style="font-weight:600; margin-top:var(--cf-space-3);">2. Intentar escanear el código QR a menos de 50 cm o con ángulo de 90°.</dt>
+      <dd style="margin:var(--cf-space-1) 0;">Incumplimiento de la distancia de lectura óptica (requiere 1 m y 30°). El equipo no reconoce la posición. <strong>Estrategia:</strong> Practicar el posicionamiento a 1 m marcando una huella guía en el suelo del taller.</dd>
+
+      <dt style="font-weight:600; margin-top:var(--cf-space-3);">3. Colocar paredes virtuales de cara a superficies de cristal brillante.</dt>
+      <dd style="margin:var(--cf-space-1) 0;">El haz infrarrojo rebota sobre la superficie reflectante y se anula. <strong>Estrategia:</strong> Enseñar el trazado en ángulo oblicuo o usar barreras físicas opacas de plástico.</dd>
+
+      <dt style="font-weight:600; margin-top:var(--cf-space-3);">4. Tirar del robot durante la pausa sin desbloquear los frenos.</dt>
+      <dd style="margin:var(--cf-space-1) 0;">Intentar mover la máquina sin desacoplar el electrofreno eléctrico. Riesgo de avería en motores. <strong>Estrategia:</strong> Explicar la acción de los frenos electromagnéticos y el uso de la palanca roja.</dd>
+
+      <dt style="font-weight:600; margin-top:var(--cf-space-3);">5. Confundir el botón de Pausa con la seta de Parada de Emergencia E-Stop.</dt>
+      <dd style="margin:var(--cf-space-1) 0;">Incomprensión del circuito de potencia. La pausa no corta motores en caso de atrapamiento inminente. <strong>Estrategia:</strong> Realizar simulacros de impacto priorizando la seta roja de golpe mecánico.</dd>
+    </dl>
+  </section>
+
+  <section class="cf-panel" style="margin-top:var(--cf-space-4);">
+    <h2>Recursos y Materiales</h2>
+    <ul style="margin:0; line-height:1.8;">
+      <li>Checklist pre-servicio (Ficha 1) — Según manuales KIRA B 50 e iRobot</li>
+      <li>Torres Virtual Wall — Para delimitación de zonas virtuales</li>
+      <li>Vallas de plástico y cinta de balizamiento — Para barreras físicas</li>
+      <li>Señales "Atención Suelo Mojado" — Según NTP 481 del INSST</li>
+      <li>Placas de código QR — Fijación en pared a 66 cm de altura</li>
+      <li>Software Webots (Cyberbotics) — Simulador 3D gratuito</li>
+      <li>iRobot Create 3 Simulator — Entorno de simulación ROS 2 / Gazebo</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="cf-topbar cf-topbar--course block-topbar" style="padding:var(--cf-space-3); margin-top:var(--cf-space-4);">
+  <a class="cf-brand" href="../../inicio.html" aria-label="Inicio del Bloque 3">
+    <img class="cf-brand__logo" src="../../../../documentacion-original/Logo tandem.png" alt="Logo Tándem">
+  </a>
+  <p style="margin:0; font-size:.85rem; color:var(--cf-color-text-muted);">Bloque 3 · Puesta en marcha supervisada · ECL-M07-TDI</p>
+</footer>
+</body>
+</html>

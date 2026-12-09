@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head><meta name="color-scheme" content="light">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Guía Docente del Bloque 2 · AUAUX · Evoluciona Cleaning 4.0</title>
+  <link rel="stylesheet" href="../../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="../bloque-theme.css">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../../../assets/js/course-progress.js" defer></script>
+<link rel="stylesheet" href="../../../assets/css/evoluciona-header.css"></head>
+<body class="block-page block-page--aula">
+  <div class="block-shell">
+    <header class="cf-topbar cf-topbar--course block-topbar">
+      <a class="cf-brand" href="../../../inicio.html" aria-label="Inicio del Bloque 2">
+        <img class="cf-brand__logo" src="../../../documentacion-original/Logo%20tandem.png" alt="Logo Tándem">
+      </a>
+      <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegacion del Bloque 2">
+        <a class="cf-nav__link" href="../../../inicio.html" id="navCursoInicio">← Inicio del curso</a>
+        <a class="cf-nav__link" href="../inicio.html">Inicio</a>
+        <a class="cf-nav__link is-active" href="../index.html" id="navAula" aria-current="page">Aula</a>
+        <a class="cf-nav__link" href="../alumno/index.html" id="navAlumno">Alumno</a>
+        <a class="cf-nav__link" href="index.html" id="navRecursos">Recursos</a>
+      </nav>
+      </header>
+
+    <main class="aula-layout" aria-label="Aula del bloque">
+      <section class="slide-stage cf-panel">
+        <div class="slide-progress cf-progress" aria-label="Progreso de pantallas">
+          <span id="slideCounter" class="cf-chip cf-chip--neutral">1 / 1</span>
+          <div class="progress-wrap cf-progress__track"><div id="slideProgress" class="progress cf-progress__fill"></div></div>
+        </div>
+        <div id="slides" class="slides" aria-live="polite"></div>
+        <div class="slide-actions">
+          <button id="prevSlide" class="cf-button cf-button--secondary navbtn" type="button">Anterior</button>
+          <button id="fullscreenBtn" class="cf-button cf-button--secondary navbtn" type="button">Pantalla completa</button>
+          <button id="nextSlide" class="cf-button cf-button--primary navbtn" type="button">Siguiente</button>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="../data/bloque2.js"></script>
+  <script src="../script.js"></script>
+  <script>
+    (() => {
+      const data = window.EDUSDK_BLOQUE || {};
+      const perfil = data.perfil_pedagogico || "";
+      if (!perfil) return;
+
+      const pw = data.pathway || {};
+      const isCierre = pw.es_cierre;
+      const isAmp = pw.es_ampliacion;
+
+      const main = document.querySelector('main');
+      if (!main) return;
+
+      main.innerHTML = `
+        <article class="cf-panel" style="max-width:800px;margin:0 auto;padding:var(--cf-space-4);">
+          <header style="border-bottom:var(--cf-border-width) solid var(--cf-color-border);padding-bottom:var(--cf-space-3);margin-bottom:var(--cf-space-3);">
+            <span class="cf-chip cf-chip--accent">${isCierre ? 'Proyecto final' : (isAmp ? 'Ampliacion opcional' : 'Experiencia practica')}</span>
+            <h1 style="margin:var(--cf-space-2) 0;font-size:clamp(1.8rem, 4vw, 2.6rem);">Guía Docente: Bloque 2 - Identificación de componentes</h1>
+          </header>
+
+          <section class="cf-panel" style="background:var(--cf-color-surface-muted);">
+            <h2 style="margin:0 0 var(--cf-space-2);font-size:1.15rem;">Duración y temporalización</h2>
+            <p style="margin:0 0 var(--cf-space-2);font-weight:600;">7,0 horas lectivas (420 minutos) en dos sesiones contiguas de 0,5 y 6,5 horas: 390 min de trabajo efectivo y dos descansos pedagógicos de 15 min.</p>
+            <p style="color:var(--cf-color-text-muted);margin:0;"><!-- Nota de diseño: la inclusión de los 30 minutos de descanso dentro del cómputo de las 7,0 horas lectivas del bloque es una propuesta didáctica pendiente de confirmación por la dirección de estudios. --></p>
+          </section>
+
+          <section class="cf-panel" style="background:var(--cf-color-surface-muted);">
+            <h2 style="margin:0 0 var(--cf-space-2);font-size:1.15rem;">Secuencia de actividades</h2>
+            <ol style="margin:0 0 var(--cf-space-2);font-size:1.05rem;">
+              <li><strong>Actividad 0: Rally Diagnóstico</strong> — 30 min. Evaluar conocimientos previos identificando piezas físicas. <em>Recursos:</em> tarjetas visuales de componentes, siluetas impresas y rotuladores. <em>Evidencia:</em> ficha de registro diagnóstico inicial.</li>
+              <li><strong>Actividad 1: Mapeo interactivo</strong> — 90 min. Reconocer físicamente sensores y actuadores en equipos reales o simulador Webots. <em>Recursos:</em> equipos físicos disponibles, ordenador con simulador Webots Fichas, ficha de trabajo 2.1. <em>Evidencia:</em> hoja de cotejo de localización de sensores y respuesta motora.</li>
+              <li><strong>Actividad 2: Sistema energético</strong> — 90 min. Aplicar normas de seguridad eléctrica (NTP 617 / RD 1215/1997) en el manejo de baterías y verificar el estado de las ruedas. <em>Recursos:</em> cables IEC, cargadores, comprobadores visuales de banda de rodadura. <em>Orientación docente:</em> verificar que la zona de carga esté seca y ventilada según NTP 617; recordar que está prohibida la manipulación de bornes internos.</li>
+              <li><strong>Actividad 3: Sistema hidráulico e interfaz</strong> — 75 min. Identificar circuito agua limpia/suja, dosificación detergente y lectura de avisos en pantalla o LED. <em>Recursos:</em> depósitos de equipos o láminas despiezadas, guía de símbolos Kärcher/iRobot. <em>Errores habituales:</em> limpiar ventanas de sensores con estropajos o detergente ácido; aplicar agua a presión sobre la pantalla.</li>
+              <li><strong>Actividad 4: Práctica de conservación</strong> — 60 min. Ejecutar tareas de mantenimiento rutinario autorizadas sin abrir la carcasa. <em>Recursos:</em> paños de microfibra, limpiacristales neutro, repuestos de cepillos y labios, ficha de checklist. <em>Orientación docente:</em> recordar los límites de intervención del RD 1215/1997; prohibido desmontar chasis o manipular baterías internas.</li>
+              <li><strong>Actividad 5: Caso práctico integrador</strong> — 45 min. Validar competencia global identificando 3 anomalías simuladas usando la rúbrica. <em>Recursos:</em> equipo preparado con anomalías ficticias seguras, rúbrica de evaluación. <em>Evidencia:</em> ficha de resolución de inspección pre-servicio + evaluación con rúbrica.</li>
+            </ol>
+          </section>
+
+          <section class="cf-panel" style="border-left:4px solid var(--cf-color-accent);">
+            <span class="cf-chip cf-chip--accent">Orientaciones de corrección</span>
+            <h2 style="margin:6px 0 var(--cf-space-2);font-size:1.1rem;">Errores habituales del alumnado y prevención</h2>
+            <ul style="margin:0 0 var(--cf-space-2);font-size:0.95rem;">
+              <li><strong>Intentar desmontar la carcasa protectora.</strong> <em>Corrección:</em> Recordar el límite del RD 1215/97: el operario solo realiza mantenimiento externo de primer nivel.</li>
+              <li><strong>Limpiar ventanas de sensores con estropajos o detergente ácido.</strong> <em>Corrección:</em> Demostrar que el estropayo raya la óptica del láser. Usar solo paño de microfibra y limpiacristales.</li>
+              <li><strong>Aplicar agua a presión o manguera sobre el robot.</strong> <em>Corrección:</em> Explicar que la electrónica superior solo resiste goteo leve (IPX3). Usar paño levemente humedecido.</li>
+              <li><strong>Tocar los contactos metálicos de carga con manos sucias.</strong> <em>Corrección:</em> Enseñar que la grasa de las manos aísla y el agua puede causar cortocircuitos.</li>
+              <li><strong>Confundir sensores ópticos con cámaras de grabación.</strong> <em>Corrección:</em> Aclarar que los escáneres láser y ultrasonidos solo miden distancias sin grabar imágenes de personas.</li>
+            </ul>
+          </section>
+
+          <section class="cf-panel" style="margin-top:var(--cf-space-4);">
+            <h2 style="margin:0 0 var(--cf-space-2);font-size:1.1recursos">Materiales y preparación</h2>
+            <ul style="margin:0 0 var(--cf-space-2);font-size:1.05rem;">
+              <li>Tarjetas visuales de componentes (filtro, rueda, cámara, cepillo, batería, pantalla)</li>
+              <li>Siluetas impresas de robot para el diagnóstico</li>
+              <li>Robots profesionales (fregadora tipo Kärcher) o robots domésticos (Roomba)</li>
+              <li>Simulador Webots Cloud (para aulas sin equipos físicos)</li>
+              <li>Láminas técnicas despiezadas de Kärcher KIRA B 50 e iRobot Roomba</li>
+              <li>Cables IEC, cargadores, paños de microfibra, limpiacristales neutro</li>
+              <li>Depósitos de agua limpia/sucia, tamiz protector de turbina, repuestos de cepillos y labios</li>
+              <li>Guía de símbolos Kärcher/iRobot</li>
+              <li>Rúbrica de evaluación de 4 niveles</li>
+            </ul>
+          </section>
+
+          <footer style="margin-top:var(--cf-space-4);border-top:var(--cf-border-width) solid var(--cf-color-border);padding-top:var(--cf-space-3);">
+            <p style="color:var(--cf-color-text-muted);margin:0;">Fuente: Ingeniería Didáctica del Bloque 2 (documentacion-original/ingenieria-didactica-bloque2.md). Este documento es de carácter orientador y no sustituye la programación oficial ni los manuales de fabricantes.</p>
+          </footer>
+        </article>
+      `;
+    })();
+  </script>
+</body>
+</html>

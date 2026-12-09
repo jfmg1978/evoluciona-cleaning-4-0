@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head><meta name="color-scheme" content="light">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AUPEX · Evoluciona Cleaning 4.0 · ECL-M07-TDI · Evaluación · Bloque 4</title>
+  <link rel="stylesheet" href="../../../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="../../bloque-theme.css">
+  <link rel="stylesheet" href="../../../../assets/css/evoluciona-header.css">
+</head>
+<body class="block-page block-page--resources">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="../../../../inicio.html" aria-label="Inicio del Bloque 4">
+      <img class="cf-brand__logo" src="../../../../documentacion-original/Logo%20tandem.png" alt="Logo Tándem">
+    </a>
+    <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegacion del Bloque 4">
+      <a class="cf-nav__link" href="../../../../inicio.html" id="navCursoInicio">← Inicio del curso</a>
+      <a class="cf-nav__link" href="../../inicio.html">Inicio</a>
+      <a class="cf-nav__link" href="../../index.html" id="navAula">Aula</a>
+      <a class="cf-nav__link" href="../../alumno/index.html" id="navAlumno">Alumno</a>
+      <a class="cf-nav__link is-active" href="../index.html" id="navRecursos" aria-current="page">Recursos</a>
+    </nav>
+  </header>
+
+  <main class="block-shell">
+    <section class="block-hero block-hero--compact">
+      <span class="cf-chip cf-chip--accent">Evaluación</span>
+      <h1>Evaluación del Bloque 4</h1>
+      <p>Rúbrica de cuatro niveles con los criterios de la ingeniería e instrumentos de evaluación citados en el bloque.</p>
+    </section>
+
+    <section id="evaluacionRoot" class="cf-panel" aria-live="polite">
+      <p>Cargando la evaluación del bloque.</p>
+    </section>
+
+    <nav class="cf-panel" aria-label="Enlaces de recursos">
+      <a class="cf-button cf-button--secondary" href="../practicas.html">Página de prácticas</a>
+      <a class="cf-button cf-button--secondary" href="../guia-docente.html">Guía docente</a>
+      <a class="cf-button cf-button--secondary" href="../index.html">Volver a Recursos</a>
+      <a class="cf-button cf-button--secondary" href="../../inicio.html">Volver al inicio del bloque</a>
+    </nav>
+  </main>
+
+  <script src="../../data/bloque4.js"></script>
+  <script>
+    (() => {
+      const data = window.EDUSDK_BLOQUE || {};
+      const root = document.getElementById('evaluacionRoot');
+      if (!root) return;
+
+      function esc(value) {
+        return String(value ?? '').replace(/[&<>"']/g, char => ({
+          '&': '&amp;',
+          '<': '&lt;',
+          '>': '&gt;',
+          '"': '&quot;',
+          "'": '&#39;'
+        }[char]));
+      }
+
+      const rubrica = data.rubrica_evaluacion || {};
+      const niveles = Array.isArray(rubrica.niveles) ? rubrica.niveles : [];
+      const criterios = Array.isArray(rubrica.criterios) ? rubrica.criterios : [];
+      const instrumentos = Array.isArray(data.instrumentos_evaluacion) ? data.instrumentos_evaluacion : [];
+
+      function criterioHTML(criterio) {
+        const celdas = Array.isArray(criterio.niveles) ? criterio.niveles : [];
+        return `
+          <tr>
+            <th scope="row" style="text-align:left;vertical-align:top;min-width:220px;">
+              <strong>${esc(criterio.id)}. ${esc(criterio.criterio)}</strong>
+              <span class="cf-chip cf-chip--neutral" style="margin-left:6px;">${esc(criterio.ra)}</span>
+              <br><span style="font-size:.82rem;color:var(--cf-color-text-muted);">Fuente: ${esc(criterio.fuente || '')}</span>
+            </th>
+            ${celdas.map(celda => '<td style="vertical-align:top;">' + esc(celda) + '</td>').join('')}
+          </tr>
+        `;
+      }
+
+      function instrumentoHTML(instrumento) {
+        return `
+          <article class="cf-card" style="padding:var(--cf-space-3);margin-bottom:var(--cf-space-3);">
+            <h3 style="margin:0 0 6px;font-size:1rem;">${esc(instrumento.nombre)}</h3>
+            <p style="margin:0 0 var(--cf-space-2);">${esc(instrumento.descripcion)}</p>
+            <p style="margin:0 0 var(--cf-space-2);"><strong>Uso:</strong> ${esc(instrumento.uso || '')}</p>
+            <p style="margin:0 0 var(--cf-space-2);font-size:.88rem;color:var(--cf-color-text-muted);"><span class="cf-chip cf-chip--neutral">Fuente: ${esc(instrumento.fuente || '')}</span></p>
+            ${instrumento.requiere_validacion ? '<aside class="cf-alert cf-alert--warning" role="note"><p class="cf-alert__body"><strong>Requiere validación:</strong> ' + esc(instrumento.motivo || '') + '</p></aside>' : ''}
+          </article>
+        `;
+      }
+
+      const cabeceras = niveles.map(nivel => '<th scope="col" style="text-align:left;vertical-align:top;">' + esc(nivel) + '</th>').join('');
+
+      root.innerHTML = `
+        <h2 style="margin:0 0 var(--cf-space-2);font-size:1.3rem;">Rúbrica de evaluación</h2>
+        <p style="color:var(--cf-color-text-muted);margin:0 0 var(--cf-space-3);">Criterios observables y cuatro niveles de la ingeniería del bloque. Cada criterio conserva su resultado de aprendizaje y su fuente.</p>
+        <div style="overflow-x:auto;">
+          <table class="cf-table" style="width:100%;border-collapse:collapse;">
+            <thead>
+              <tr>
+                <th scope="col" style="text-align:left;vertical-align:top;">Criterio observable</th>
+                ${cabeceras}
+              </tr>
+            </thead>
+            <tbody>
+              ${criterios.length ? criterios.map(criterioHTML).join('') : '<tr><td colspan="5">No constan criterios en los datos del bloque.</td></tr>'}
+            </tbody>
+          </table>
+        </div>
+        <p style="margin:var(--cf-space-2) 0 0;font-size:.88rem;color:var(--cf-color-text-muted);"><span class="cf-chip cf-chip--neutral">Fuente: ${esc(rubrica.fuente || '')}</span></p>
+
+        <h2 style="margin:var(--cf-space-4) 0 var(--cf-space-2);font-size:1.3rem;">Instrumentos de evaluación</h2>
+        <p style="color:var(--cf-color-text-muted);margin:0 0 var(--cf-space-3);">Instrumentos citados por la ingeniería. Los que dependen de equipos, manuales, permisos o herramientas de registro se aíslan como pendientes de validación.</p>
+        ${instrumentos.length ? instrumentos.map(instrumentoHTML).join('') : '<p>No constan instrumentos de evaluación en los datos del bloque.</p>'}
+      `;
+    })();
+  </script>
+</body>
+</html>

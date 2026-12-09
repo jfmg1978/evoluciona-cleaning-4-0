@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head><meta name="color-scheme" content="light">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Prácticas · Bloque 5 · Seguridad en el uso de dispositivos eléctricos y electrónicos</title>
+  <link rel="stylesheet" href="../../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="../bloque-theme.css">
+  <link rel="stylesheet" href="../../../assets/css/evoluciona-header.css"></head>
+<body class="block-page block-page--resources">
+<header class="cf-topbar cf-topbar--course block-topbar">
+  <a class="cf-brand" href="../../../inicio.html" aria-label="Inicio del Bloque 5">
+    <img class="cf-brand__logo" src="../../../documentacion-original/Logo%20tandem.png" alt="Logo Tándem">
+  </a>
+  <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegacion del Bloque 5">
+    <a class="cf-nav__link" href="../../../inicio.html" id="navCursoInicio">← Inicio del curso</a>
+    <a class="cf-nav__link" href="../inicio.html">Inicio</a>
+    <a class="cf-nav__link" href="../index.html" id="navAula">Aula</a>
+    <a class="cf-nav__link" href="../alumno/index.html" id="navAlumno">Alumno</a>
+    <a class="cf-nav__link is-active" href="index.html" id="navRecursos" aria-current="page">Recursos</a>
+  </nav>
+</header>
+
+<main class="block-shell">
+  <section class="block-hero block-hero--compact">
+    <span class="cf-chip cf-chip--accent">Prácticas</span>
+    <h1>Fichas de Práctica del Bloque 5</h1>
+    <p>Las prácticas y actividades desarrolladas en la ingeniería, con sus datos y campos completos.</p>
+  </section>
+
+  <section class="cf-panel" style="margin: var(--cf-space-4) 0;">
+    <h2 style="margin:0 0 var(--cf-space-2);font-size:1.15rem;">Prácticas desarrolladas</h2>
+    <p style="color:var(--cf-color-text-muted);margin:0;">A continuación se muestran las prácticas y actividades definidas en la ingeniería didáctica del Bloque 5, con todos sus campos y fuentes trazables.</p>
+  </section>
+
+  <div id="practicasContainer" style="margin: var(--cf-space-4) 0;"></div>
+</main>
+
+<script>
+(() => {
+  const data = window.EDUSDK_BLOQUE || {};
+  const container = document.getElementById('practicasContainer');
+  if (!container) return;
+
+  const practicas = data.practicas || [];
+  if (!Array.isArray(practicas) || !practicas.length) {
+    container.innerHTML = '<p style="color:var(--cf-color-text-muted);margin:0;">No hay datos de prácticas disponibles.</p>';
+    return;
+  }
+
+  const html = practicas.map((p, i) => `
+    <div class="cf-card" style="padding:var(--cf-space-3); margin:0 0 var(--cf-space-3);">
+      <div style="display:flex;align-items:center;gap:8px;margin-bottom:6px;">
+        <span class="cf-chip cf-chip--neutral">Practica ${i + 1}</span>
+        <h3 style="margin:0;font-size:1.05rem;">${p.titulo || `Practica ${i + 1}`}</h3>
+      </div>
+      <p style="color:var(--cf-color-text-muted);margin:0 0 var(--cf-space-2);">${p.objetivo || 'Objetivo no definido'}</p>
+      <p style="color:var(--cf-color-text-muted);font-size:.85rem;margin:0 0 var(--cf-space-2);">Duración: ${p.duracion_min} min</p>
+      <p style="color:var(--cf-color-text-muted);font-size:.85rem;margin:0 0 var(--cf-space-2);">Fuente: ${p.fuente || 'Fuente no especificada'}</p>
+      ${p.requiere_validacion ? `<p class="cf-alert cf-alert--warning" style="margin:var(--cf-space-2) 0 0;"><strong>Requiere validación:</strong> ${p.motivo || ''}</p>` : ''}
+      <p style="color:var(--cf-color-text-muted);font-size:.85rem;margin:0;">${p.evidencia ? 'Evidencia: ' + p.evidencia : ''}</p>
+    </div>
+  `).join('');
+
+  container.innerHTML = html;
+})();
+</script>
+
+<script src="../data/bloque5.js"></script>
+</body>
+</html>

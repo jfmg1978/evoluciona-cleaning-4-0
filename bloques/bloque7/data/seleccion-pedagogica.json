@@ -5,8 +5,8 @@
   ],
   "unidad_id": "bloque7",
   "titulo": "Registro digital de pruebas, incidencias y resultados",
-  "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-  "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
+  "resultado_observable": "Capacita al personal operario para registrar de forma digital todas las pruebas, comprobaciones iniciales, incidencias surgidas y resultados finales del servicio",
+  "comprobacion": "Participa en el taller monográfico, revisa la presentación y las diapositivas, y completa el registro digital de pruebas, incidencias y resultados en la plataforma Fixeets GMAO/AppSheet",
   "es_cierre": true,
   "es_ampliacion": false,
   "siguiente_unidad": null,
@@ -21,44 +21,44 @@
       {
         "id": "bloque1",
         "titulo": "Robótica auxiliar en limpieza: usos, límites y supervisión humana",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "Explica criterios para analizar robótica auxiliar en limpieza, distingue capacidades documentadas de incertidumbres y justifica una recomendación acotada o la necesidad de consultar fuentes y a la persona responsable.",
+        "comprobacion": "Participa en el taller monográfico, revisa la presentación y el test del bloque con sus explicaciones."
       },
       {
         "id": "bloque2",
         "titulo": "Identificación de componentes: sensores, actuadores, batería, carga, ruedas, depósitos, avisos y mantenimiento básico",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "Explica cómo identificar los componentes de los robots de limpieza (sensores, actuadores, batería, carga, ruedas, depósitos) mediante inspección visual y códigos QR.",
+        "comprobacion": "Participa en la actividad de identificación de componentes en el taller, reconociendo cada elemento según su ficha técnica."
       },
       {
         "id": "bloque3",
         "titulo": "Puesta en marcha supervisada de dispositivos básicos o simuladores",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "Supervisa el arranque correcto del robot: verificación de sensores, sistemas de navegación y confirmación de que el equipo responde al comando de inicio.",
+        "comprobacion": "Participa en la simulación de puesta en marcha, comprobando que todos los sistemas están operativos antes del inicio de la ruta."
       },
       {
         "id": "bloque4",
         "titulo": "Supervisión de funcionamiento y detección de incidencias",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "Identifica y clasifica las incidencias operativas durante la supervisión de la ruta del robot.",
+        "comprobacion": "Registra una incidencia simulada en la plataforma Fixeets GMAO con código de error y descripción del fallo."
       },
       {
         "id": "bloque5",
         "titulo": "Seguridad en el uso de dispositivos eléctricos y electrónicos",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "Verifica las condiciones de seguridad eléctrica y los elementos de protección antes de la operación del robot.",
+        "comprobacion": "Completa la checklist de seguridad eléctrica según NTP 617 y revisión de cables y conexiones."
       },
       {
         "id": "bloque6",
         "titulo": "Comparación entre limpieza manual, mecanizada y apoyada por tecnología",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "Compara los resultados y eficiencia de la limpieza manual frente a la asistida por tecnología robótica.",
+        "comprobacion": "Elabora una matriz comparativa con los datos de m²/h, consumos y tiempos de ambos métodos."
       },
       {
         "id": "bloque7",
         "titulo": "Registro digital de pruebas, incidencias y resultados",
-        "resultado_observable": "PENDIENTE: definir tras recibir la ingeniería didáctica.",
-        "comprobacion": "PENDIENTE: definir tras recibir la ingeniería didáctica."
+        "resultado_observable": "Capacita al personal operario para registrar de forma digital todas las pruebas, comprobaciones iniciales, incidencias surgidas y resultados finales del servicio",
+        "comprobacion": "Participa en el taller monográfico, revisa la presentación y las diapositivas, y completa el registro digital de pruebas, incidencias y resultados en la plataforma Fixeets GMAO/AppSheet"
       }
     ],
     "cierre": "bloque7",
@@ -88,5 +88,17 @@
       "proyecto",
       "reto"
     ]
-  }
+  },
+  "pendientes_validacion": [
+    {
+      "decision": "Validación de Dispositivos en Aula",
+      "texto": "Queda pendiente de confirmar por la dirección del centro formativo si el alumnado utilizará tabletas proporcionadas por el aula o sus propios dispositivos móviles personales (BYOD) para las prácticas de escaneo QR y rellenado de formularios.",
+      "fuente": "Ingeniería Bloque 7 §8.4"
+    },
+    {
+      "decision": "Aprobación de la Distribución Horaria",
+      "texto": "Confirmar la división de las 2,5 horas del Bloque 7 (30 minutos tras el Bloque 6 + 120 minutos en la sesión final) según el calendario definitivo del curso.",
+      "fuente": "Ingeniería Bloque 7 §8.4"
+    }
+  ]
 }

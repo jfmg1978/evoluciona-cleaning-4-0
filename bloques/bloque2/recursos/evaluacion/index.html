@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head><meta name="color-scheme" content="light">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rúbrica de Evaluación · Bloque 2 · AUPEX · Evoluciona Cleaning 4.0</title>
+  <link rel="stylesheet" href="../../../../assets/edusdk-design-system/tokens/tokens.css">
+  <link rel="stylesheet" href="../../../../assets/edusdk-design-system/tokens/semantic-tokens.css">
+  <link rel="stylesheet" href="../../../../assets/edusdk-design-system/components/components.css">
+  <link rel="stylesheet" href="../../bloque-theme.css">
+  <script src="../../../../assets/js/course-progress.js" defer></script>
+<link rel="stylesheet" href="../../../../assets/css/evoluciona-header.css"></head>
+<body class="block-page block-page--resources">
+  <header class="cf-topbar cf-topbar--course block-topbar">
+    <a class="cf-brand" href="../../../../inicio.html" aria-label="Inicio del Bloque 2">
+      <img class="cf-brand__logo" src="../../../../documentacion-original/Logo%20tandem.png" alt="Logo Tándem">
+    </a>
+    <nav id="blockNav" class="cf-nav cf-nav--horizontal block-nav" aria-label="Navegacion del Bloque 2">
+      <a class="cf-nav__link" href="../../../../inicio.html" id="navCursoInicio">← Inicio del curso</a>
+      <a class="cf-nav__link" href="../../inicio.html">Inicio</a>
+      <a class="cf-nav__link" href="../../index.html" id="navAula">Aula</a>
+      <a class="cf-nav__link" href="../../alumno/index.html" id="navAlumno">Alumno</a>
+      <a class="cf-nav__link is-active" href="index.html" id="navRecursos" aria-current="page">Recursos</a>
+    </nav>
+  </header>
+
+  <main class="block-shell">
+    <section class="block-hero block-hero--compact">
+      <span class="cf-chip cf-chip--accent">Rúbrica</span>
+      <h1>Rúbrica de Evaluación del Bloque 2</h1>
+      <p>Matriz de 4 niveles para la identificación de componentes de dispositivos auxiliares de limpieza</p>
+    </section>
+
+    <section class="rubrica-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Criterio Evaluable</th>
+            <th>Nivel 1: Inicial / Necesita Apoyo</th>
+            <th>Nivel 2: En Desarrollo</th>
+            <th>Nivel 3: Competente</th>
+            <th>Nivel 4: Avanzado / Autónomo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1. Identificación de Sensores y Actuadores <br><span style="font-size:0.8rem; color:#666;">*(RA2.1 y RA2.2)</span></td>
+            <td>Confunde los tipos de sensores o desconoce la función de los motores y cepillos.</td>
+            <td>Identifica sensores básicos (parachoques), pero le cuesta ubicar el LiDAR o explicar los actuadores.</td>
+            <td>Localiza y explica correctamente todos los sensores y actuadores en equipos reales o simuladores.</td>
+            <td>Justifica con precisión la respuesta del robot ante la obstrucción o fallo de cada sensor y actuador.</td>
+          </tr>
+          <tr>
+            <td>2. Carga y Seguridad Eléctrica <br><span style="font-size:0.8rem; color:#666;">*(RA2.3)</span></td>
+            <td>Manipula cables de forma insegura o desconoce los riesgos de la estación de carga.</td>
+            <td>Realiza la conexión de carga pero olvida verificar previamente el estado del cable o contactos.</td>
+            <td>Ejecuta la secuencia de recarga de forma 100% segura siguiendo las normas del INSST y del manual.</td>
+            <td>Muestra autonomía completa en la verificación de seguridad eléctrica y resuelve dudas de sus compañeros/as.</td>
+          </tr>
+          <tr>
+            <td>3. Manejo de Depósitos e Interfaz <br><span style="font-size:0.8rem; color:#666;">*(RA2.4)</span></td>
+            <td>Confunde los depósitos de agua limpia y sucia o desconoce el significado de los avisos LED.</td>
+            <td>Extrae los depósitos correctamente pero requiere ayuda para interpretar las alertas de la pantalla.</td>
+            <td>Extrae, vacía e interpreta las señales ópticas/acústicas y avisos de la pantalla según el manual.</td>
+            <td>Identifica anomalías en el flujo de fluidos a partir de los avisos del panel con rapidez y precisión.</td>
+          </tr>
+          <tr>
+            <td>4. Mantenimiento Básico de 1º Nivel <br><span style="font-size:0.8rem; color:#666;">*(RA2.5)</span></td>
+            <td>Intenta reparaciones no permitidas o realiza la limpieza con materiales abrasivos.</td>
+            <td>Ejecuta el mantenimiento básico pero olvida consultar el checklist del fabricante.</td>
+            <td>Limpia sensores, filtros y sustituye cepillos/labios desgastados aplicando la lista de cotejo.</td>
+            <td>Ejecuta el mantenimiento de primer nivel con acabado profesional, fundamentando cada paso en el manual.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="instrumentos">
+      <h2>Instrumentos de Evaluación</h2>
+      <p>Matriz de rúbrica de 4 niveles en plantilla Excel/AppSheet para la calificación en tiempo real por parte del equipo formador, citando <strong>Ingeniería Bloque 2 §8</strong>.</p>
+    </section>
+  </main>
+
+  <script src="../../data/bloque2.js"></script>
+  <script>
+    (() => {
+      const data = window.EDUSDK_BLOQUE || {};
+      const perfil = data.perfil_pedagogico || "";
+      if (!perfil) return;
+
+      const main = document.querySelector('main');
+      if (!main) return;
+
+      main.innerHTML = `
+        <article class="cf-panel" style="max-width:800px;margin:0 auto;padding:var(--cf-space-4);">
+          <header style="border-bottom:var(--cf-border-width) solid var(--cf-color-border);padding-bottom:var(--cf-space-3);margin-bottom:var(--cf-space-3);">
+            <span class="cf-chip cf-chip--accent">Rúbrica</span>
+            <h1 style="margin:var(--cf-space-2) 0;font-size:clamp(1.8rem, 4vw, 2.6rem);">Rúbrica de Evaluación del Bloque 2</h1>
+          </header>
+
+          <section class="cf-panel" style="background:var(--cf-color-surface-muted);">
+            <h2 style="margin:0 0 var(--cf-space-2);font-size:1.15rem;">Criterios y Niveles</h2>
+            <table style="width:100%;border-collapse:collapse;">
+              <thead>
+                <tr style="background:var(--cf-color-surface);">
+                  <th style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-on-surface);">Criterio</th>
+                  <th style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-on-surface);">Nivel 1</th>
+                  <th style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-on-surface);">Nivel 2</th>
+                  <th style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-on-surface);">Nivel 3</th>
+                  <th style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-on-surface);">Nivel 4</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);font-weight:600;">1. Identificación de Sensores y Actuadores</td>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-muted);">Confunde los tipos de sensores o desconoce la función de los motores y cepillos.</td>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-muted);">Identifica sensores básicos (parachoques), pero le cuesta ubicar el LiDAR o explicar los actuadores.</td>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-muted);">Localiza y explica correctamente todos los sensores y actuadores en equipos reales o simuladores.</td>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-muted);">Justifica con precisión la respuesta del robot ante la obstrucción o fallo de cada sensor y actuador.</td>
+                </tr>
+                <tr>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);font-weight:600;">2. Carga y Seguridad Eléctrica</td>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-muted);">Manipula cables de forma insegura o desconoce los riesgos de la estación de carga.</td>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-muted);">Realiza la conexión de carga pero olvida verificar previamente el estado del cable o contactos.</td>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-muted);">Ejecuta la secuencia de recarga de forma 100% segura siguiendo las normas del INSST y del manual.</td>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-muted);">Muestra autonomía completa en la verificación de seguridad eléctrica y resuelve dudas de sus compañeros/as.</td>
+                </tr>
+                <tr>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);font-weight:600;">3. Manejo de Depósitos e Interfaz</td>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-muted);">Confunde los depósitos de agua limpia y sucia o desconoce el significado de los avisos LED.</td>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-muted);">Extrae los depósitos correctamente pero requiere ayuda para interpretar las alertas de la pantalla.</td>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-muted);">Extrae, vacía e interpreta las señales ópticas/acústicas y avisos de la pantalla según el manual.</td>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-muted);">Identifica anomalías en el flujo de fluidos a partir de los avisos del panel con rapidez y precisión.</td>
+                </tr>
+                <tr>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);font-weight:600;">4. Mantenimiento Básico de 1º Nivel</td>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-muted);">Intenta reparaciones no permitidas o realiza la limpieza con materiales abrasivos.</td>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-muted);">Ejecuta el mantenimiento básico pero olvida consultar el checklist del fabricante.</td>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-muted);">Limpia sensores, filtros y sustituye cepillos/labios desgastados aplicando la lista de cotejo.</td>
+                  <td style="padding:var(--cf-space-2);border:var(--cf-border-width) solid var(--cf-color-border);color:var(--cf-color-text-muted);">Ejecuta el mantenimiento de primer nivel con acabado profesional, fundamentando cada paso en el manual.</td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+
+          <section class="cf-panel" style="margin-top:var(--cf-space-4);">
+            <h2 style="margin:0 0 var(--cf-space-2);font-size:1.1rem;">Instrumentos de Evaluación</h2>
+            <p style="color:var(--cf-color-text-muted);margin:0;">Matriz de rúbrica de 4 niveles en plantilla Excel/AppSheet para la calificación en tiempo real por parte del equipo formador. <em>Fuente: Ingeniería Bloque 2 §8</em></p>
+          </section>
+        </article>
+      `;
+    })();
+  </script>
+</body>
+</html>
